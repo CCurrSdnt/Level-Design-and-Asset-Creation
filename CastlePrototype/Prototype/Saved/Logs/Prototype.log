@@ -3341,3 +3341,89 @@ LogConfig: Set CVar [[fx.NiagaraAllowRuntimeScalabilityChanges:1]]
 [2026.12.15-23.24.04:511][754]LogContentBrowser: Attempting asset rename: NewMaterialInstanceConstant -> Copper
 [2026.12.15-23.24.04:537][754]LogContentBrowser: End creating deferred item NewMaterialInstanceConstant
 [2026.12.15-23.24.04:572][754]LogMaterial: Display: Missing cached shadermap for /Engine/Transient.MaterialInstanceConstant_11 in PCD3D_SM6, Default, SM6, Editor (DDC key hash: f43b1fafb64a38dee9c41451084ad51a45556dd7), compiling. Is special engine material.
+[2026.12.15-23.25.39:929][789]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1446.261719
+[2026.12.15-23.25.40:923][792]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.15-23.25.40:923][792]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1446.933960, Update Interval: 335.276337
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: ================================================
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: Total job queries 2,351, among them cache hits 59 (2.51%), DDC hits 323 (13.74%), Duplicates 636 (27.05%)
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: Tracking 1,656 distinct input hashes that result in 1,091 distinct outputs (65.88%)
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: RAM used: 11.87 MiB of 819.20 MiB budget. Usage: 1.45%
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: Shaders Compiled: 1,340
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: Jobs assigned 1,340, completed 1,340 (100%)
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: Average time worker was idle: 4.60 s
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: Time job spent in pending queue: average 35.04 s, longest 80.54 s
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: Job execution time: average 0.65 s, max 3.12 s
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: Job life time (pending + execution): average 35.69 s, max 80.77
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: Shader code size: total 17.095 MiB, numShaders 1,365, average 12.824 KiB, min 1.199 KiB, max 36.605 KiB
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 90.25 s
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: Jobs were issued in 1,340 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: Average processing rate: 14.85 jobs/sec
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: Total thread time: 739.452 s
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: Total thread preprocess time: 50.343 s
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: Percentage time preprocessing: 6.81%
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: Effective parallelization: 8.19 (times faster than compiling all shaders on one thread). Compare with number of workers: 10 - 0.819304
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS (compiled  440 times, average 1.07 sec, max 2.75 sec, min 0.00 sec)
+[2026.12.15-23.25.50:917][822]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    2 times, average 1.05 sec, max 1.09 sec, min 1.00 sec)
+[2026.12.15-23.25.50:918][822]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    2 times, average 0.93 sec, max 1.22 sec, min 0.64 sec)
+[2026.12.15-23.25.50:918][822]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled   21 times, average 0.86 sec, max 1.46 sec, min 0.34 sec)
+[2026.12.15-23.25.50:918][822]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled   21 times, average 0.84 sec, max 1.50 sec, min 0.30 sec)
+[2026.12.15-23.25.50:918][822]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.15-23.25.50:918][822]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 63.61% of total time (compiled  440 times, average 1.07 sec, max 2.75 sec, min 0.00 sec)
+[2026.12.15-23.25.50:918][822]LogShaderCompilers: Display:                                               FHWRasterizeMS - 4.29% of total time (compiled  120 times, average 0.26 sec, max 0.41 sec, min 0.12 sec)
+[2026.12.15-23.25.50:918][822]LogShaderCompilers: Display:                                               FHWRasterizeVS - 4.13% of total time (compiled   84 times, average 0.36 sec, max 0.49 sec, min 0.23 sec)
+[2026.12.15-23.25.50:918][822]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS - 2.44% of total time (compiled   21 times, average 0.86 sec, max 1.46 sec, min 0.34 sec)
+[2026.12.15-23.25.50:918][822]LogShaderCompilers: Display:                                             FDebugViewModePS - 2.42% of total time (compiled   23 times, average 0.78 sec, max 1.28 sec, min 0.36 sec)
+[2026.12.15-23.25.50:918][822]LogShaderCompilers: Display: === Material stats ===
+[2026.12.15-23.25.50:918][822]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.15-23.25.50:918][822]LogShaderCompilers: Display: Materials Translated:    168
+[2026.12.15-23.25.50:918][822]LogShaderCompilers: Display: Material Total Translate Time: 0.15 s
+[2026.12.15-23.25.50:918][822]LogShaderCompilers: Display: Material Translation Only: 0.08 s (50%)
+[2026.12.15-23.25.50:918][822]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (1%)
+[2026.12.15-23.25.50:918][822]LogShaderCompilers: Display: Material Cache Hits: 22 (13%)
+[2026.12.15-23.25.50:918][822]LogShaderCompilers: Display: ================================================
+[2026.12.15-23.31.42:603][440]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1808.934082
+[2026.12.15-23.31.43:601][443]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.15-23.31.43:601][443]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1809.601196, Update Interval: 348.066650
+[2026.12.15-23.32.29:683][581]LogUObjectHash: Compacting FUObjectHashTables data took   0.61ms
+[2026.12.15-23.32.29:687][581]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/FirstPerson/Lvl_FirstPerson' took 0.047
+[2026.12.15-23.32.29:687][581]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/LevelPrototyping/Materials/Copper] ([1] browsable assets)...
+[2026.12.15-23.32.29:754][581]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/LevelPrototyping/Materials/Copper.Copper]
+[2026.12.15-23.32.29:754][581]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Materials/Copper]
+[2026.12.15-23.32.29:762][581]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/LevelPrototyping/Materials/Copper_Auto2
+[2026.12.15-23.32.29:762][581]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Copper_Auto2C9B66DE141C256A51C9BCDAB0AD1BEC6.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Autosaves/Game/LevelPrototyping/Materials/Copper_Auto2.uasset'
+[2026.12.15-23.32.29:763][581]LogFileHelpers: Auto-saving content packages took 0.076
+[2026.12.15-23.32.40:612][ 78]LogUObjectHash: Compacting FUObjectHashTables data took   0.47ms
+[2026.12.15-23.32.40:865][ 78]LogSlate: Last resort fallback font was requested. Font: '<unknown>', Character: '<unknown>'
+[2026.12.15-23.32.40:920][ 78]LogSlate: Display: Synchronously lazy loading font file '../../../Engine/Content/SlateDebug/Fonts/LastResort.ttf' with subface index 0 in Game thread.
+[2026.12.15-23.32.40:921][ 78]LogSlate: Display: Took 0.052444 seconds to synchronously load lazily loaded font '../../../Engine/Content/SlateDebug/Fonts/LastResort.ttf' (5269K) on Game thread.
+[2026.12.15-23.32.40:921][ 78]LogSlate: Display: Freetype font face in memory successfully created with synchronously loaded raw font file '../../../Engine/Content/SlateDebug/Fonts/LastResort.ttf' subface 0 in Game thread.
+[2026.12.15-23.32.40:921][ 78]LogSlate: Display: Font face '../../../Engine/Content/SlateDebug/Fonts/LastResort.ttf' subface index 0 successfully added to font face map in Game thread.
+[2026.12.15-23.32.42:169][ 78]LogSlate: Window 'Delete Assets' being destroyed
+[2026.12.15-23.32.42:300][ 78]LogUObjectHash: Compacting FUObjectHashTables data took   1.37ms
+[2026.12.15-23.32.42:350][ 78]LogUObjectHash: Compacting FUObjectHashTables data took   0.44ms
+[2026.12.15-23.32.42:370][ 78]LogUObjectHash: Compacting FUObjectHashTables data took   0.29ms
+[2026.12.15-23.32.43:431][138]LogUObjectHash: Compacting FUObjectHashTables data took   0.28ms
+[2026.12.15-23.32.44:213][138]LogSlate: Window 'Delete Assets' being destroyed
+[2026.12.15-23.32.44:247][138]LogUObjectHash: Compacting FUObjectHashTables data took   0.47ms
+[2026.12.15-23.32.44:270][138]LogUObjectHash: Compacting FUObjectHashTables data took   0.52ms
+[2026.12.15-23.32.44:289][138]LogUObjectHash: Compacting FUObjectHashTables data took   0.28ms
+[2026.12.15-23.32.44:956][169]LogUObjectHash: Compacting FUObjectHashTables data took   0.23ms
+[2026.12.15-23.32.45:776][169]LogSlate: Window 'Delete Assets' being destroyed
+[2026.12.15-23.32.45:806][169]LogUObjectHash: Compacting FUObjectHashTables data took   0.95ms
+[2026.12.15-23.32.45:830][169]LogUObjectHash: Compacting FUObjectHashTables data took   0.68ms
+[2026.12.15-23.32.45:851][169]LogUObjectHash: Compacting FUObjectHashTables data took   0.32ms
+[2026.12.15-23.32.46:721][225]LogUObjectHash: Compacting FUObjectHashTables data took   0.37ms
+[2026.12.15-23.32.47:569][225]LogSlate: Window 'Delete Assets' being destroyed
+[2026.12.15-23.32.47:602][225]LogUObjectHash: Compacting FUObjectHashTables data took   0.45ms
+[2026.12.15-23.32.47:623][225]LogUObjectHash: Compacting FUObjectHashTables data took   0.47ms
+[2026.12.15-23.32.47:642][225]LogUObjectHash: Compacting FUObjectHashTables data took   0.26ms
+[2026.12.15-23.32.50:176][414]LogUObjectHash: Compacting FUObjectHashTables data took   0.46ms
+[2026.12.15-23.32.51:913][414]LogSlate: Window 'Delete Assets' being destroyed
+[2026.12.15-23.32.52:046][414]LogUObjectGlobals: Force Deleting 1 Package(s):
+	Asset Name: /Game/LevelPrototyping/Materials/Copper.Copper
+	Asset Type: MaterialInstanceConstant
+[2026.12.15-23.32.52:612][414]LogDatasmithContent: Do not use the UDatasmithStaticMeshCADImportData to store CAD data as the class is now deprecated.
+[2026.12.15-23.32.53:023][414]LogMaterial: Display: Missing cached shadermap for /Engine/Transient.MaterialInstanceConstant_11 in PCD3D_SM6, Default, SM6, Editor (DDC key hash: 6081897a152219b75836921a21998cbdf1485664), compiling. Is special engine material.
