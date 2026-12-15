@@ -3458,3 +3458,780 @@ System max path length: 260.
 [2026.12.15-22.04.23:961][952]LogPlayLevel: Display: Destroying online subsystem :Context_12
 [2026.12.15-22.05.01:309][288]LogVSAccessor: No running Visual Studio instance could be reused, launching 'C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\devenv.exe' with parameters ''
 [2026.12.15-22.05.10:391][847]LogAssetEditorSubsystem: Opening Asset editor for StaticMesh /Game/LevelPrototyping/Textures/Mesh.Mesh
+[2026.12.15-22.07.16:234][764]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.15-22.07.16:323][764]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Mesh
+[2026.12.15-22.07.16:323][764]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/LevelPrototyping/Textures/Mesh] ([1] browsable assets)...
+[2026.12.15-22.07.16:341][764]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/LevelPrototyping/Textures/Mesh.Mesh]
+[2026.12.15-22.07.16:341][764]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Mesh]
+[2026.12.15-22.07.16:354][764]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Mesh
+[2026.12.15-22.07.16:354][764]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Mesh01946BE849DB943D0F10599833600C1F.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Mesh.uasset'
+[2026.12.15-22.07.16:368][764]LogFileHelpers: InternalPromptForCheckoutAndSave took 134.786 ms (total: 1.04 sec)
+[2026.12.15-22.07.16:418][764]LogContentValidation: Enabled validators:
+[2026.12.15-22.07.16:418][764]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.15-22.07.16:418][764]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.15-22.07.16:418][764]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.15-22.07.16:418][764]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.15-22.07.16:418][764]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.15-22.07.16:418][764]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.15-22.07.16:418][764]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.15-22.07.16:418][764]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.15-22.07.16:418][764]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.15-22.07.16:418][764]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.15-22.07.16:418][764]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.15-22.07.16:418][764]AssetCheck: /Game/LevelPrototyping/Textures/Mesh Validating asset
+[2026.12.15-22.07.16:418][764]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.15-22.07.16:418][764]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.15-22.07.16:418][764]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.15-22.07.16:418][764]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.15-22.07.16:418][764]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.15-22.07.16:419][764]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.15-22.07.16:419][764]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.15-22.07.16:419][764]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.15-22.07.16:419][764]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.15-22.07.16:419][764]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.15-22.07.16:444][764]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.15-22.07.17:207][820]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.15-22.07.17:260][820]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Mesh
+[2026.12.15-22.07.17:260][820]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Mesh] ([1] browsable assets)...
+[2026.12.15-22.07.17:260][820]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Mesh]
+[2026.12.15-22.07.17:269][820]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Mesh
+[2026.12.15-22.07.17:270][820]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Mesh2B4E7F0D4FE6559DCB03438FA458EBF5.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Mesh.uasset'
+[2026.12.15-22.07.17:275][820]LogFileHelpers: InternalPromptForCheckoutAndSave took 68.674 ms (total: 1.11 sec)
+[2026.12.15-22.07.17:344][820]LogContentValidation: Enabled validators:
+[2026.12.15-22.07.17:344][820]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.15-22.07.17:344][820]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.15-22.07.17:344][820]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.15-22.07.17:344][820]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.15-22.07.17:344][820]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.15-22.07.17:344][820]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.15-22.07.17:344][820]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.15-22.07.17:344][820]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.15-22.07.17:344][820]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.15-22.07.17:344][820]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.15-22.07.17:344][820]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.15-22.07.17:344][820]AssetCheck: /Game/LevelPrototyping/Textures/Mesh Validating asset
+[2026.12.15-22.07.17:344][820]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.15-22.07.17:344][820]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.15-22.07.17:344][820]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.15-22.07.17:344][820]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.15-22.07.17:345][820]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.15-22.07.17:345][820]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.15-22.07.17:345][820]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.15-22.07.17:345][820]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.15-22.07.17:345][820]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.15-22.07.17:345][820]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.15-22.07.20:835][878]LogSlate: Window 'Message' being destroyed
+[2026.12.15-22.07.20:841][878]Message dialog closed, result: Yes, title: Message, text: Would you like to apply level of detail changes to Mesh?
+
+(No will lose all changes!)
+[2026.12.15-22.07.20:843][878]LogStaticMesh: Display: Building static mesh Mesh (Required Memory Estimate: 0.300708 MB)...
+[2026.12.15-22.07.20:844][878]LogStaticMesh: Adjacency [0.00s], tris: 188, UVs 1
+[2026.12.15-22.07.20:845][878]LogStaticMesh: Clustering [0.00s]. Ratio: 1.000000
+[2026.12.15-22.07.20:845][878]LogStaticMesh: Leaves [0.00s]
+[2026.12.15-22.07.20:847][878]LogStaticMesh: Reduce [0.00s]
+[2026.12.15-22.07.20:847][878]LogStaticMesh: Fallback [0.00s], num tris: 188
+[2026.12.15-22.07.20:847][878]LogStaticMesh: Fallback [0.00s], num tris: 188
+[2026.12.15-22.07.20:848][878]LogStaticMesh: ConstrainClusters:
+[2026.12.15-22.07.20:848][878]LogStaticMesh:   Input: 3 Clusters, 314 Triangles and 370 Vertices
+[2026.12.15-22.07.20:848][878]LogStaticMesh:   Output without splits: 3 Clusters, 314 Triangles and 370 Vertices
+[2026.12.15-22.07.20:848][878]LogStaticMesh:   Output with splits: 3 Clusters, 314 Triangles and 370 Vertices
+[2026.12.15-22.07.20:848][878]LogStaticMesh: Material Stats - Unique Materials: 1, Fast Path Clusters: 3, Slow Path Clusters: 0, 1 Material: 3, 2 Materials: 0, 3 Materials: 0, At Least 4 Materials: 0
+[2026.12.15-22.07.20:848][878]LogStaticMesh: WritePages: 1
+[2026.12.15-22.07.20:848][878]LogStaticMesh:   Root: GPU size: 4820 bytes. 1 Pages. 4820.000 bytes per page (14.709% utilization).
+[2026.12.15-22.07.20:848][878]LogStaticMesh:   Streaming: 0 bytes.
+[2026.12.15-22.07.20:848][878]LogStaticMesh:   Page data disk size: 3892 bytes. Fixup data size: 88 bytes.
+[2026.12.15-22.07.20:848][878]LogStaticMesh:   Total GPU size: 4820 bytes, Total disk size: 3980 bytes.
+[2026.12.15-22.07.20:848][878]LogStaticMesh: Encode [0.00s]
+[2026.12.15-22.07.20:848][878]LogStaticMesh: NaniteBuild [0.00s]
+[2026.12.15-22.07.20:857][878]LogStaticMesh: Built static mesh [0.01s] /Game/LevelPrototyping/Textures/Mesh.Mesh
+[2026.12.15-22.07.21:073][878]LogSlate: Window 'Mesh' being destroyed
+[2026.12.15-22.07.21:079][878]LogSlate: Window 'Mesh' being destroyed
+[2026.12.15-22.07.21:113][878]LogWorld: UWorld::CleanupWorld for World_6, bSessionEnded=true, bCleanupResources=true
+[2026.12.15-22.07.21:113][878]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.15-22.07.21:198][878]LogUObjectHash: Compacting FUObjectHashTables data took   0.48ms
+[2026.12.15-22.07.35:051][183]Cmd: DELETE
+[2026.12.15-22.07.35:051][183]Cmd: ACTOR DELETE
+[2026.12.15-22.07.35:054][183]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.15-22.07.35:078][183]LogUObjectHash: Compacting FUObjectHashTables data took   0.57ms
+[2026.12.15-22.07.35:081][183]LogEditorActor: Deleted 1 Actors (0.029 secs)
+[2026.12.15-22.08.06:237][171]Cmd: DELETE
+[2026.12.15-22.08.06:237][171]Cmd: ACTOR DELETE
+[2026.12.15-22.08.06:238][171]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.15-22.08.06:259][171]LogUObjectHash: Compacting FUObjectHashTables data took   0.24ms
+[2026.12.15-22.08.06:263][171]LogEditorActor: Deleted 1 Actors (0.025 secs)
+[2026.12.15-22.08.14:387][983]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.15-22.08.14:393][983]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.15-22.08.14:393][983]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.12.15-22.08.14:394][983]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 675 us (total: 22.199 ms)
+[2026.12.15-22.08.14:394][983]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.15-22.08.14:394][983]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.15-22.08.14:394][983]LogPlayLevel: Display: Creating online subsystem for client :Context_14
+[2026.12.15-22.08.14:397][983]LogOnline: OSS: Created online subsystem instance for: :Context_14
+[2026.12.15-22.08.14:409][984]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.15-22.08.14:411][984]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.15-22.08.14:412][984]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 299 us (total: 3.318 ms)
+[2026.12.15-22.08.14:412][984]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002669s)
+[2026.12.15-22.08.14:412][984]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.002728s)
+[2026.12.15-22.08.14:431][984]LogUObjectHash: Compacting FUObjectHashTables data took   0.45ms
+[2026.12.15-22.08.14:434][984]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.12.15-22.08.14:435][984]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.15-22.08.14:435][984]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.15-22.08.14:435][984]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.15-22.08.14:435][984]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.15-22.08.14:435][984]LogWorldPartition: Display: WorldPartition initialize took 554 us (total: 1.38 sec)
+[2026.12.15-22.08.14:436][984]LogPlayLevel: PIE: World Init took: (0.002235s)
+[2026.12.15-22.08.14:436][984]LogAudio: Display: Creating Audio Device:                 Id: 8, Scope: Unique, Realtime: True
+[2026.12.15-22.08.14:436][984]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.15-22.08.14:436][984]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.15-22.08.14:436][984]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.15-22.08.14:436][984]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.15-22.08.14:436][984]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.15-22.08.14:436][984]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.15-22.08.14:436][984]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.15-22.08.14:436][984]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.15-22.08.14:436][984]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.15-22.08.14:436][984]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.15-22.08.14:436][984]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.15-22.08.14:436][984]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.15-22.08.14:436][984]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.15-22.08.14:443][984]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Speakers (6- USB Audio Device)'
+[2026.12.15-22.08.14:444][984]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone (6- USB Audio Device)'
+[2026.12.15-22.08.14:445][984]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Speakers (6- USB Audio Device)'
+[2026.12.15-22.08.14:445][984]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone (6- USB Audio Device)'
+[2026.12.15-22.08.14:447][984]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (6- USB Audio Device)'
+[2026.12.15-22.08.14:448][984]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone (6- USB Audio Device)'
+[2026.12.15-22.08.14:453][984]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.15-22.08.14:453][984]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.15-22.08.14:453][984]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.15-22.08.14:453][984]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.15-22.08.14:455][984]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.15-22.08.14:455][984]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.15-22.08.14:455][984]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.15-22.08.14:455][984]LogAudioMixer: Display: Using Audio Hardware Device Speakers (6- USB Audio Device)
+[2026.12.15-22.08.14:455][984]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.15-22.08.14:455][984]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.15-22.08.14:455][984]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.15-22.08.14:456][984]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=8
+[2026.12.15-22.08.14:458][984]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=8
+[2026.12.15-22.08.14:460][984]LogInit: FAudioDevice initialized with ID 8.
+[2026.12.15-22.08.14:460][984]LogAudio: Display: Audio Device (ID: 8) registered with world 'Lvl_FirstPerson'.
+[2026.12.15-22.08.14:460][984]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 8
+[2026.12.15-22.08.14:461][984]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.15-22.08.14:465][984]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.15-22.08.14:466][984]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 0) at 2026.12.15-22.08.14
+[2026.12.15-22.08.14:467][984]LogWorld: Bringing up level for play took: 0.000840
+[2026.12.15-22.08.14:467][984]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.15-22.08.14:470][984]PIE: Server logged in
+[2026.12.15-22.08.14:472][984]PIE: Play in editor total start time 0.079 seconds.
+[2026.12.15-22.08.14:541][985]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.15-22.08.18:738][407]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.15-22.08.18:738][407]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.15-22.08.18:738][407]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.15-22.08.18:739][407]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.15-22.08.18:739][407]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.12.15-22.08.18:741][407]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.15-22.08.18:743][407]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.15-22.08.18:772][407]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.15-22.08.18:772][407]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 8
+[2026.12.15-22.08.18:773][407]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=8, StreamState=4
+[2026.12.15-22.08.18:778][407]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.15-22.08.18:783][407]LogUObjectHash: Compacting FUObjectHashTables data took   0.64ms
+[2026.12.15-22.08.18:828][408]LogPlayLevel: Display: Destroying online subsystem :Context_14
+[2026.12.15-22.08.30:371][431]LogAssetEditorSubsystem: Opening Asset editor for StaticMesh /Game/LevelPrototyping/Textures/Mesh.Mesh
+[2026.12.15-22.08.38:777][952]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1790.427246
+[2026.12.15-22.08.38:968][965]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.15-22.08.38:968][965]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1790.603394, Update Interval: 357.476746
+[2026.12.15-22.09.00:374][386]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.15-22.09.00:431][386]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Mesh
+[2026.12.15-22.09.00:431][386]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/LevelPrototyping/Textures/Mesh] ([1] browsable assets)...
+[2026.12.15-22.09.00:444][386]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/LevelPrototyping/Textures/Mesh.Mesh]
+[2026.12.15-22.09.00:444][386]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Mesh]
+[2026.12.15-22.09.00:454][386]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Mesh
+[2026.12.15-22.09.00:454][386]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/MeshDB9AB3DE437A773D3C901E8B832D237D.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Mesh.uasset'
+[2026.12.15-22.09.00:464][386]LogFileHelpers: InternalPromptForCheckoutAndSave took 89.912 ms (total: 1.20 sec)
+[2026.12.15-22.09.00:550][386]LogContentValidation: Enabled validators:
+[2026.12.15-22.09.00:550][386]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.15-22.09.00:550][386]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.15-22.09.00:550][386]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.15-22.09.00:550][386]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.15-22.09.00:550][386]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.15-22.09.00:550][386]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.15-22.09.00:550][386]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.15-22.09.00:550][386]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.15-22.09.00:550][386]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.15-22.09.00:550][386]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.15-22.09.00:550][386]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.15-22.09.00:551][386]AssetCheck: /Game/LevelPrototyping/Textures/Mesh Validating asset
+[2026.12.15-22.09.00:551][386]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.15-22.09.00:551][386]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.15-22.09.00:551][386]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.15-22.09.00:551][386]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.15-22.09.00:551][386]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.15-22.09.00:551][386]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.15-22.09.00:551][386]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.15-22.09.00:551][386]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.15-22.09.00:551][386]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.15-22.09.00:551][386]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.15-22.09.03:992][665]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.15-22.09.03:999][665]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.15-22.09.03:999][665]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.12.15-22.09.04:000][665]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 540 us (total: 22.739 ms)
+[2026.12.15-22.09.04:000][665]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.15-22.09.04:000][665]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.15-22.09.04:000][665]LogPlayLevel: Display: Creating online subsystem for client :Context_16
+[2026.12.15-22.09.04:002][665]LogOnline: OSS: Created online subsystem instance for: :Context_16
+[2026.12.15-22.09.04:016][666]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.15-22.09.04:018][666]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.15-22.09.04:019][666]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 297 us (total: 3.616 ms)
+[2026.12.15-22.09.04:019][666]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002571s)
+[2026.12.15-22.09.04:019][666]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.002620s)
+[2026.12.15-22.09.04:046][666]LogUObjectHash: Compacting FUObjectHashTables data took   0.49ms
+[2026.12.15-22.09.04:048][666]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.12.15-22.09.04:050][666]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.15-22.09.04:050][666]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.15-22.09.04:050][666]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.15-22.09.04:050][666]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.15-22.09.04:050][666]LogWorldPartition: Display: WorldPartition initialize took 592 us (total: 1.38 sec)
+[2026.12.15-22.09.04:050][666]LogPlayLevel: PIE: World Init took: (0.002412s)
+[2026.12.15-22.09.04:050][666]LogAudio: Display: Creating Audio Device:                 Id: 9, Scope: Unique, Realtime: True
+[2026.12.15-22.09.04:050][666]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.15-22.09.04:050][666]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.15-22.09.04:050][666]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.15-22.09.04:050][666]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.15-22.09.04:050][666]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.15-22.09.04:050][666]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.15-22.09.04:050][666]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.15-22.09.04:050][666]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.15-22.09.04:051][666]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.15-22.09.04:051][666]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.15-22.09.04:051][666]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.15-22.09.04:051][666]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.15-22.09.04:051][666]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.15-22.09.04:058][666]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Speakers (6- USB Audio Device)'
+[2026.12.15-22.09.04:059][666]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone (6- USB Audio Device)'
+[2026.12.15-22.09.04:060][666]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Speakers (6- USB Audio Device)'
+[2026.12.15-22.09.04:061][666]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone (6- USB Audio Device)'
+[2026.12.15-22.09.04:062][666]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (6- USB Audio Device)'
+[2026.12.15-22.09.04:062][666]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone (6- USB Audio Device)'
+[2026.12.15-22.09.04:066][666]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.15-22.09.04:066][666]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.15-22.09.04:066][666]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.15-22.09.04:067][666]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.15-22.09.04:069][666]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.15-22.09.04:069][666]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.15-22.09.04:069][666]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.15-22.09.04:069][666]LogAudioMixer: Display: Using Audio Hardware Device Speakers (6- USB Audio Device)
+[2026.12.15-22.09.04:069][666]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.15-22.09.04:069][666]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.15-22.09.04:069][666]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.15-22.09.04:070][666]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=9
+[2026.12.15-22.09.04:072][666]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=9
+[2026.12.15-22.09.04:075][666]LogInit: FAudioDevice initialized with ID 9.
+[2026.12.15-22.09.04:075][666]LogAudio: Display: Audio Device (ID: 9) registered with world 'Lvl_FirstPerson'.
+[2026.12.15-22.09.04:075][666]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 9
+[2026.12.15-22.09.04:075][666]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.15-22.09.04:079][666]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.15-22.09.04:080][666]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 0) at 2026.12.15-22.09.04
+[2026.12.15-22.09.04:080][666]LogWorld: Bringing up level for play took: 0.000901
+[2026.12.15-22.09.04:081][666]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.15-22.09.04:085][666]PIE: Server logged in
+[2026.12.15-22.09.04:087][666]PIE: Play in editor total start time 0.087 seconds.
+[2026.12.15-22.09.04:153][667]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.15-22.09.14:109][701]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.15-22.09.14:109][701]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.15-22.09.14:109][701]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.15-22.09.14:110][701]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.15-22.09.14:110][701]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.12.15-22.09.14:113][701]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.15-22.09.14:116][701]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.15-22.09.14:148][701]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.15-22.09.14:148][701]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 9
+[2026.12.15-22.09.14:148][701]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=9, StreamState=4
+[2026.12.15-22.09.14:154][701]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.15-22.09.14:158][701]LogUObjectHash: Compacting FUObjectHashTables data took   0.62ms
+[2026.12.15-22.09.14:206][702]LogPlayLevel: Display: Destroying online subsystem :Context_16
+[2026.12.15-22.09.48:153][790]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.15-22.09.48:219][790]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Mesh
+[2026.12.15-22.09.48:219][790]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/LevelPrototyping/Textures/Mesh] ([1] browsable assets)...
+[2026.12.15-22.09.48:230][790]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/LevelPrototyping/Textures/Mesh.Mesh]
+[2026.12.15-22.09.48:230][790]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Mesh]
+[2026.12.15-22.09.48:239][790]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Mesh
+[2026.12.15-22.09.48:239][790]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Mesh134CEEF4493A02B8F15420B73EC351BE.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Mesh.uasset'
+[2026.12.15-22.09.48:257][790]LogFileHelpers: InternalPromptForCheckoutAndSave took 105.223 ms (total: 1.30 sec)
+[2026.12.15-22.09.48:345][790]LogContentValidation: Enabled validators:
+[2026.12.15-22.09.48:345][790]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.15-22.09.48:345][790]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.15-22.09.48:345][790]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.15-22.09.48:345][790]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.15-22.09.48:345][790]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.15-22.09.48:345][790]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.15-22.09.48:345][790]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.15-22.09.48:345][790]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.15-22.09.48:345][790]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.15-22.09.48:345][790]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.15-22.09.48:346][790]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.15-22.09.48:346][790]AssetCheck: /Game/LevelPrototyping/Textures/Mesh Validating asset
+[2026.12.15-22.09.48:346][790]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.15-22.09.48:346][790]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.15-22.09.48:346][790]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.15-22.09.48:346][790]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.15-22.09.48:346][790]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.15-22.09.48:346][790]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.15-22.09.48:346][790]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.15-22.09.48:347][790]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.15-22.09.48:347][790]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.15-22.09.48:347][790]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.15-22.09.51:824][ 44]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.15-22.09.51:831][ 44]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.15-22.09.51:831][ 44]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.12.15-22.09.51:831][ 44]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 529 us (total: 23.269 ms)
+[2026.12.15-22.09.51:831][ 44]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.15-22.09.51:831][ 44]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.15-22.09.51:832][ 44]LogPlayLevel: Display: Creating online subsystem for client :Context_17
+[2026.12.15-22.09.51:835][ 44]LogOnline: OSS: Created online subsystem instance for: :Context_17
+[2026.12.15-22.09.51:849][ 45]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.15-22.09.51:851][ 45]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.15-22.09.51:852][ 45]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 341 us (total: 3.957 ms)
+[2026.12.15-22.09.51:852][ 45]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002787s)
+[2026.12.15-22.09.51:852][ 45]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.002832s)
+[2026.12.15-22.09.51:871][ 45]LogUObjectHash: Compacting FUObjectHashTables data took   0.47ms
+[2026.12.15-22.09.51:873][ 45]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.12.15-22.09.51:874][ 45]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.15-22.09.51:874][ 45]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.15-22.09.51:874][ 45]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.15-22.09.51:874][ 45]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.15-22.09.51:874][ 45]LogWorldPartition: Display: WorldPartition initialize took 549 us (total: 1.38 sec)
+[2026.12.15-22.09.51:875][ 45]LogPlayLevel: PIE: World Init took: (0.002356s)
+[2026.12.15-22.09.51:875][ 45]LogAudio: Display: Creating Audio Device:                 Id: 10, Scope: Unique, Realtime: True
+[2026.12.15-22.09.51:875][ 45]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.15-22.09.51:875][ 45]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.15-22.09.51:875][ 45]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.15-22.09.51:875][ 45]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.15-22.09.51:875][ 45]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.15-22.09.51:875][ 45]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.15-22.09.51:875][ 45]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.15-22.09.51:875][ 45]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.15-22.09.51:875][ 45]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.15-22.09.51:875][ 45]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.15-22.09.51:875][ 45]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.15-22.09.51:875][ 45]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.15-22.09.51:875][ 45]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.15-22.09.51:882][ 45]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Speakers (6- USB Audio Device)'
+[2026.12.15-22.09.51:882][ 45]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone (6- USB Audio Device)'
+[2026.12.15-22.09.51:883][ 45]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Speakers (6- USB Audio Device)'
+[2026.12.15-22.09.51:884][ 45]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone (6- USB Audio Device)'
+[2026.12.15-22.09.51:886][ 45]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (6- USB Audio Device)'
+[2026.12.15-22.09.51:886][ 45]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone (6- USB Audio Device)'
+[2026.12.15-22.09.51:891][ 45]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.15-22.09.51:891][ 45]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.15-22.09.51:891][ 45]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.15-22.09.51:892][ 45]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.15-22.09.51:894][ 45]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.15-22.09.51:894][ 45]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.15-22.09.51:894][ 45]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.15-22.09.51:894][ 45]LogAudioMixer: Display: Using Audio Hardware Device Speakers (6- USB Audio Device)
+[2026.12.15-22.09.51:894][ 45]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.15-22.09.51:894][ 45]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.15-22.09.51:894][ 45]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.15-22.09.51:895][ 45]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=10
+[2026.12.15-22.09.51:896][ 45]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=10
+[2026.12.15-22.09.51:898][ 45]LogInit: FAudioDevice initialized with ID 10.
+[2026.12.15-22.09.51:898][ 45]LogAudio: Display: Audio Device (ID: 10) registered with world 'Lvl_FirstPerson'.
+[2026.12.15-22.09.51:898][ 45]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 10
+[2026.12.15-22.09.51:899][ 45]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.15-22.09.51:903][ 45]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.15-22.09.51:904][ 45]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 0) at 2026.12.15-22.09.51
+[2026.12.15-22.09.51:904][ 45]LogWorld: Bringing up level for play took: 0.000918
+[2026.12.15-22.09.51:905][ 45]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.15-22.09.51:908][ 45]PIE: Server logged in
+[2026.12.15-22.09.51:910][ 45]PIE: Play in editor total start time 0.079 seconds.
+[2026.12.15-22.09.51:977][ 46]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.15-22.09.56:304][457]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.15-22.09.56:304][457]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.15-22.09.56:305][457]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.15-22.09.56:305][457]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.15-22.09.56:305][457]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.12.15-22.09.56:309][457]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.15-22.09.56:312][457]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.15-22.09.56:338][457]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.15-22.09.56:338][457]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 10
+[2026.12.15-22.09.56:338][457]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=10, StreamState=4
+[2026.12.15-22.09.56:345][457]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.15-22.09.56:349][457]LogUObjectHash: Compacting FUObjectHashTables data took   0.52ms
+[2026.12.15-22.09.56:396][458]LogPlayLevel: Display: Destroying online subsystem :Context_17
+[2026.12.15-22.10.01:476][946]LogWindows: LaunchFileInExternalEditor D:/Unreal Engine/UE_5.8/Engine/Source/Runtime/Engine/Classes/Components/StaticMeshComponent.h 
+[2026.12.15-22.10.01:725][946]LogWindows: Launch application code for D:/Unreal Engine/UE_5.8/Engine/Source/Runtime/Engine/Classes/Components/StaticMeshComponent.h : 42
+[2026.12.15-22.10.01:725][946]LogVSAccessor: Warning: Couldn't access Visual Studio
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:733][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:734][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:735][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:736][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:737][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.01:825][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.02:113][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.02:156][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.02:175][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.02:298][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.02:321][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.02:392][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.02:710][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.02:718][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.02:727][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.02:808][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.02:863][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.02:863][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.02:863][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.02:863][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.02:863][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.02:899][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.02:957][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.02:962][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:192][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:254][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:254][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:269][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:269][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:279][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:279][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:279][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:279][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:279][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:279][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:279][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:279][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:280][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:281][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:282][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:283][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:283][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:283][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:283][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:283][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:283][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:283][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:283][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:283][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:283][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:283][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:283][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:283][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:283][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:285][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:293][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:293][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:294][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:298][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:298][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:300][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:307][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:308][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:309][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:311][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:312][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:312][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:312][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:312][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:312][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:316][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:318][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:318][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:330][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:332][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:332][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:337][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.03:337][946]LogVSAccessor: Warning: Couldn't access module table
+[2026.12.15-22.10.28:972][496]LogSlate: Window 'Mesh' being destroyed
+[2026.12.15-22.10.28:980][496]LogSlate: Window 'Mesh' being destroyed
+[2026.12.15-22.10.29:028][496]LogWorld: UWorld::CleanupWorld for World_7, bSessionEnded=true, bCleanupResources=true
+[2026.12.15-22.10.29:028][496]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.15-22.10.29:070][496]LogUObjectHash: Compacting FUObjectHashTables data took   0.46ms
+[2026.12.15-22.10.44:296][220]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.15-22.10.44:300][220]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.15-22.10.44:300][220]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.12.15-22.10.44:301][220]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 576 us (total: 23.845 ms)
+[2026.12.15-22.10.44:301][220]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.15-22.10.44:301][220]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.15-22.10.44:301][220]LogPlayLevel: Display: Creating online subsystem for client :Context_18
+[2026.12.15-22.10.44:304][220]LogOnline: OSS: Created online subsystem instance for: :Context_18
+[2026.12.15-22.10.44:319][221]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.15-22.10.44:323][221]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.15-22.10.44:323][221]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 308 us (total: 4.265 ms)
+[2026.12.15-22.10.44:323][221]LogPlayLevel: PIE: StaticDuplicateObject took: (0.003822s)
+[2026.12.15-22.10.44:323][221]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.003871s)
+[2026.12.15-22.10.44:341][221]LogUObjectHash: Compacting FUObjectHashTables data took   0.53ms
+[2026.12.15-22.10.44:344][221]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.12.15-22.10.44:345][221]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.15-22.10.44:345][221]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.15-22.10.44:345][221]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.15-22.10.44:345][221]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.15-22.10.44:346][221]LogWorldPartition: Display: WorldPartition initialize took 671 us (total: 1.38 sec)
+[2026.12.15-22.10.44:346][221]LogPlayLevel: PIE: World Init took: (0.002520s)
+[2026.12.15-22.10.44:346][221]LogAudio: Display: Creating Audio Device:                 Id: 11, Scope: Unique, Realtime: True
+[2026.12.15-22.10.44:346][221]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.15-22.10.44:346][221]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.15-22.10.44:346][221]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.15-22.10.44:346][221]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.15-22.10.44:346][221]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.15-22.10.44:346][221]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.15-22.10.44:346][221]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.15-22.10.44:346][221]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.15-22.10.44:346][221]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.15-22.10.44:346][221]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.15-22.10.44:346][221]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.15-22.10.44:347][221]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.15-22.10.44:347][221]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.15-22.10.44:354][221]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Speakers (6- USB Audio Device)'
+[2026.12.15-22.10.44:355][221]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone (6- USB Audio Device)'
+[2026.12.15-22.10.44:356][221]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Speakers (6- USB Audio Device)'
+[2026.12.15-22.10.44:357][221]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone (6- USB Audio Device)'
+[2026.12.15-22.10.44:358][221]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (6- USB Audio Device)'
+[2026.12.15-22.10.44:359][221]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone (6- USB Audio Device)'
+[2026.12.15-22.10.44:363][221]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.15-22.10.44:363][221]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.15-22.10.44:363][221]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.15-22.10.44:363][221]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.15-22.10.44:365][221]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.15-22.10.44:365][221]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.15-22.10.44:365][221]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.15-22.10.44:366][221]LogAudioMixer: Display: Using Audio Hardware Device Speakers (6- USB Audio Device)
+[2026.12.15-22.10.44:366][221]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.15-22.10.44:366][221]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.15-22.10.44:366][221]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.15-22.10.44:366][221]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=11
+[2026.12.15-22.10.44:369][221]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=11
+[2026.12.15-22.10.44:371][221]LogInit: FAudioDevice initialized with ID 11.
+[2026.12.15-22.10.44:371][221]LogAudio: Display: Audio Device (ID: 11) registered with world 'Lvl_FirstPerson'.
+[2026.12.15-22.10.44:371][221]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 11
+[2026.12.15-22.10.44:371][221]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.15-22.10.44:375][221]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.15-22.10.44:376][221]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 0) at 2026.12.15-22.10.44
+[2026.12.15-22.10.44:376][221]LogWorld: Bringing up level for play took: 0.000904
+[2026.12.15-22.10.44:377][221]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.15-22.10.44:381][221]PIE: Server logged in
+[2026.12.15-22.10.44:382][221]PIE: Play in editor total start time 0.082 seconds.
+[2026.12.15-22.10.44:449][222]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.15-22.10.49:133][768]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.15-22.10.49:133][768]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.15-22.10.49:134][768]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.15-22.10.49:134][768]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.15-22.10.49:135][768]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.12.15-22.10.49:137][768]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.15-22.10.49:140][768]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.15-22.10.49:175][768]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.15-22.10.49:176][768]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 11
+[2026.12.15-22.10.49:176][768]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=11, StreamState=4
+[2026.12.15-22.10.49:182][768]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.15-22.10.49:187][768]LogUObjectHash: Compacting FUObjectHashTables data took   0.48ms
+[2026.12.15-22.10.49:236][769]LogPlayLevel: Display: Destroying online subsystem :Context_18
