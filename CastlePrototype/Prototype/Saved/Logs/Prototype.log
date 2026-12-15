@@ -3427,3 +3427,379 @@ LogConfig: Set CVar [[fx.NiagaraAllowRuntimeScalabilityChanges:1]]
 	Asset Type: MaterialInstanceConstant
 [2026.12.15-23.32.52:612][414]LogDatasmithContent: Do not use the UDatasmithStaticMeshCADImportData to store CAD data as the class is now deprecated.
 [2026.12.15-23.32.53:023][414]LogMaterial: Display: Missing cached shadermap for /Engine/Transient.MaterialInstanceConstant_11 in PCD3D_SM6, Default, SM6, Editor (DDC key hash: 6081897a152219b75836921a21998cbdf1485664), compiling. Is special engine material.
+[2026.12.15-23.34.02:194][414]LogUObjectHash: Compacting FUObjectHashTables data took   0.45ms
+[2026.12.15-23.34.02:222][414]LogUObjectHash: Compacting FUObjectHashTables data took   0.58ms
+[2026.12.15-23.34.02:248][414]LogUObjectHash: Compacting FUObjectHashTables data took   0.25ms
+[2026.12.15-23.34.21:500][594]LogInterchangeEngine: [Pending] Importing
+[2026.12.15-23.34.21:559][594]LogInterchangeEngine: [Pending] Importing - Operation Completed.
+[2026.12.15-23.34.21:559][594]LogInterchangeEngine: [Success] Import Done
+[2026.12.15-23.34.21:733][595]LogInterchangeEngine: [Pending] Importing
+[2026.12.15-23.34.21:830][595]LogInterchangeEngine: [Pending] Importing - Operation Completed.
+[2026.12.15-23.34.21:830][595]LogInterchangeEngine: [Success] Import Done
+[2026.12.15-23.34.22:017][596]LogInterchangeEngine: [Pending] Importing
+[2026.12.15-23.34.22:074][596]LogInterchangeEngine: [Pending] Importing - Operation Completed.
+[2026.12.15-23.34.22:074][596]LogInterchangeEngine: [Success] Import Done
+[2026.12.15-23.34.22:296][597]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.15-23.34.22:410][597]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/mesh_Default_normal
+[2026.12.15-23.34.22:410][597]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/LevelPrototyping/Textures/mesh_Default_normal] ([1] browsable assets)...
+[2026.12.15-23.34.22:412][597]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/LevelPrototyping/Textures/mesh_Default_normal.mesh_Default_normal]
+[2026.12.15-23.34.22:412][597]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/mesh_Default_normal]
+[2026.12.15-23.34.22:465][597]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/mesh_Default_normal
+[2026.12.15-23.34.22:466][597]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_normalF46BC7094E7F09CDBE29729519BD2B6C.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/mesh_Default_normal.uasset'
+[2026.12.15-23.34.22:467][597]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/mesh_Default_baseColor
+[2026.12.15-23.34.22:467][597]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/LevelPrototyping/Textures/mesh_Default_baseColor] ([1] browsable assets)...
+[2026.12.15-23.34.22:469][597]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/LevelPrototyping/Textures/mesh_Default_baseColor.mesh_Default_baseColor]
+[2026.12.15-23.34.22:469][597]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/mesh_Default_baseColor]
+[2026.12.15-23.34.22:506][597]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/mesh_Default_baseColor
+[2026.12.15-23.34.22:507][597]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_baseColor53329C3A4F83D0ECFDD592946BDF8F2B.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/mesh_Default_baseColor.uasset'
+[2026.12.15-23.34.22:517][597]LogFileHelpers: InternalPromptForCheckoutAndSave took 220.172 ms (total: 2.72 sec)
+[2026.12.15-23.34.22:675][598]LogContentValidation: Enabled validators:
+[2026.12.15-23.34.22:675][598]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.15-23.34.22:675][598]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.15-23.34.22:675][598]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.15-23.34.22:675][598]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.15-23.34.22:675][598]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.15-23.34.22:675][598]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.15-23.34.22:675][598]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.15-23.34.22:675][598]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.15-23.34.22:675][598]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.15-23.34.22:675][598]LogContentValidation: Display: Starting to validate 2 assets (0 associated objects such as actors)
+[2026.12.15-23.34.22:675][598]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.15-23.34.22:676][598]AssetCheck: /Game/LevelPrototyping/Textures/mesh_Default_normal Validating asset
+[2026.12.15-23.34.22:676][598]AssetCheck: /Game/LevelPrototyping/Textures/mesh_Default_baseColor Validating asset
+[2026.12.15-23.34.22:676][598]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.15-23.34.22:676][598]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.15-23.34.22:676][598]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.15-23.34.22:676][598]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 2
+[2026.12.15-23.34.22:676][598]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.15-23.34.22:676][598]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.15-23.34.22:676][598]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.15-23.34.22:676][598]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.15-23.34.22:676][598]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.15-23.34.22:676][598]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.15-23.34.25:528][909]AssetReimport: Reimported asset mesh_Default_normal from D:/Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/mesh_Default_Normal.png.
+[2026.12.15-23.34.25:528][909]AssetReimport: Reimported asset mesh_Default_baseColor from D:/Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/mesh_Default_BaseColor.png.
+[2026.12.15-23.34.51:540][941]LogShaderCompilers: Display: ================================================
+[2026.12.15-23.34.51:540][941]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.15-23.34.51:540][941]LogShaderCompilers: Display: Total job queries 4,185, among them cache hits 1,068 (25.52%), DDC hits 323 (7.72%), Duplicates 710 (16.97%)
+[2026.12.15-23.34.51:540][941]LogShaderCompilers: Display: Tracking 2,407 distinct input hashes that result in 1,175 distinct outputs (48.82%)
+[2026.12.15-23.34.51:540][941]LogShaderCompilers: Display: RAM used: 12.55 MiB of 819.20 MiB budget. Usage: 1.53%
+[2026.12.15-23.34.51:540][941]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.15-23.34.51:540][941]LogShaderCompilers: Display: Shaders Compiled: 2,091
+[2026.12.15-23.34.51:540][941]LogShaderCompilers: Display: Jobs assigned 2,091, completed 2,091 (100%)
+[2026.12.15-23.34.51:540][941]LogShaderCompilers: Display: Average time worker was idle: 5.08 s
+[2026.12.15-23.34.51:540][941]LogShaderCompilers: Display: Time job spent in pending queue: average 33.66 s, longest 80.54 s
+[2026.12.15-23.34.51:540][941]LogShaderCompilers: Display: Job execution time: average 0.74 s, max 3.12 s
+[2026.12.15-23.34.51:540][941]LogShaderCompilers: Display: Job life time (pending + execution): average 34.40 s, max 80.77
+[2026.12.15-23.34.51:540][941]LogShaderCompilers: Display: Shader code size: total 28.738 MiB, numShaders 2,139, average 13.758 KiB, min 1.199 KiB, max 36.605 KiB
+[2026.12.15-23.34.51:540][941]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 159.04 s
+[2026.12.15-23.34.51:540][941]LogShaderCompilers: Display: Jobs were issued in 2,091 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.12.15-23.34.51:540][941]LogShaderCompilers: Display: Average processing rate: 13.15 jobs/sec
+[2026.12.15-23.34.51:540][941]LogShaderCompilers: Display: Total thread time: 1,346.223 s
+[2026.12.15-23.34.51:540][941]LogShaderCompilers: Display: Total thread preprocess time: 91.276 s
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display: Percentage time preprocessing: 6.78%
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display: Effective parallelization: 8.46 (times faster than compiling all shaders on one thread). Compare with number of workers: 10 - 0.846453
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS (compiled  800 times, average 1.15 sec, max 2.95 sec, min 0.00 sec)
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    3 times, average 1.05 sec, max 1.30 sec, min 0.64 sec)
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    3 times, average 0.94 sec, max 1.09 sec, min 0.72 sec)
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display:                            TMaterialCHS_IS_FNoLightMapPolicy (compiled    2 times, average 0.82 sec, max 0.93 sec, min 0.70 sec)
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled   35 times, average 0.81 sec, max 1.46 sec, min 0.34 sec)
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 68.54% of total time (compiled  800 times, average 1.15 sec, max 2.95 sec, min 0.00 sec)
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display:                                               FHWRasterizeMS - 4.86% of total time (compiled  192 times, average 0.34 sec, max 0.57 sec, min 0.12 sec)
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display:                                               FHWRasterizeVS - 3.48% of total time (compiled  120 times, average 0.39 sec, max 0.52 sec, min 0.23 sec)
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display:                                             FDebugViewModePS - 2.27% of total time (compiled   40 times, average 0.76 sec, max 1.28 sec, min 0.36 sec)
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS - 2.11% of total time (compiled   35 times, average 0.81 sec, max 1.46 sec, min 0.34 sec)
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display: === Material stats ===
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display: Materials Translated:    169
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display: Material Total Translate Time: 0.16 s
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display: Material Translation Only: 0.08 s (50%)
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (1%)
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display: Material Cache Hits: 22 (13%)
+[2026.12.15-23.34.51:541][941]LogShaderCompilers: Display: ================================================
+[2026.12.15-23.35.08:695][ 54]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/LevelPrototyping/Textures/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic
+[2026.12.15-23.35.08:727][ 54]LogModuleManager: InternalLoadLibrary: 'TextureEditor' ('D:/Unreal Engine/UE_5.8/Engine/Binaries/Win64/UnrealEditor-TextureEditor.dll')
+[2026.12.15-23.35.19:112][132]LogTexture: Display: Building texture TwoD: /Game/LevelPrototyping/Textures/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 302.583323 MB), EncodeSpeed: Final
+[2026.12.15-23.35.20:654][286]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.15-23.35.20:712][286]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/mesh_Default_OcclusionRoughnessMetallic
+[2026.12.15-23.35.20:712][286]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/LevelPrototyping/Textures/mesh_Default_OcclusionRoughnessMetallic] ([1] browsable assets)...
+[2026.12.15-23.35.20:716][286]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/LevelPrototyping/Textures/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic]
+[2026.12.15-23.35.20:716][286]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/mesh_Default_OcclusionRoughnessMetallic]
+[2026.12.15-23.35.20:748][286]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/mesh_Default_OcclusionRoughnessMetallic
+[2026.12.15-23.35.20:748][286]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_OcclusionRoughnessM0634B6D44042E385667AC18C170DE167.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/mesh_Default_OcclusionRoughnessMetallic.uasset'
+[2026.12.15-23.35.20:755][286]LogFileHelpers: InternalPromptForCheckoutAndSave took 100.192 ms (total: 2.82 sec)
+[2026.12.15-23.35.20:818][286]LogContentValidation: Enabled validators:
+[2026.12.15-23.35.20:818][286]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.15-23.35.20:818][286]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.15-23.35.20:818][286]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.15-23.35.20:818][286]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.15-23.35.20:818][286]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.15-23.35.20:818][286]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.15-23.35.20:818][286]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.15-23.35.20:818][286]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.15-23.35.20:818][286]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.15-23.35.20:818][286]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.15-23.35.20:818][286]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.15-23.35.20:819][286]AssetCheck: /Game/LevelPrototyping/Textures/mesh_Default_OcclusionRoughnessMetallic Validating asset
+[2026.12.15-23.35.20:819][286]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.15-23.35.20:819][286]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.15-23.35.20:819][286]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.15-23.35.20:820][286]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.15-23.35.20:820][286]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.15-23.35.20:820][286]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.15-23.35.20:820][286]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.15-23.35.20:820][286]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.15-23.35.20:820][286]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.15-23.35.20:820][286]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.15-23.35.20:850][286]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.15-23.35.22:010][413]LogSlate: Window 'mesh_Default_OcclusionRoughnessMetallic' being destroyed
+[2026.12.15-23.35.22:018][413]LogSlate: Window 'mesh_Default_OcclusionRoughnessMetallic' being destroyed
+[2026.12.15-23.35.49:192][ 44]LogContentBrowser: Deferred new asset file creation: NewMaterial
+[2026.12.15-23.35.49:201][ 44]LogContentBrowser: Creating deferred item: NewMaterial
+[2026.12.15-23.35.49:214][ 45]LogContentBrowser: Renaming the item being created (Deferred Item: NewMaterial).
+[2026.12.15-23.35.52:243][401]LogContentBrowser: Attempting asset rename: NewMaterial -> Pan
+[2026.12.15-23.35.52:261][401]LogContentBrowser: End creating deferred item NewMaterial
+[2026.12.15-23.35.54:039][520]LogAssetEditorSubsystem: Opening Asset editor for Material /Game/LevelPrototyping/Textures/Pan.Pan
+[2026.12.15-23.36.47:871][596]LogStreaming: Display: FlushAsyncLoading(434): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.15-23.36.52:495][949]LogStreaming: Display: FlushAsyncLoading(435): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: ================================================
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: Total job queries 4,258, among them cache hits 1,097 (25.76%), DDC hits 324 (7.61%), Duplicates 727 (17.07%)
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: Tracking 2,414 distinct input hashes that result in 1,176 distinct outputs (48.72%)
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: RAM used: 12.55 MiB of 819.20 MiB budget. Usage: 1.53%
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: Shaders Compiled: 2,146
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: Jobs assigned 2,146, completed 2,146 (100%)
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: Average time worker was idle: 5.69 s
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: Time job spent in pending queue: average 32.80 s, longest 80.54 s
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: Job execution time: average 0.73 s, max 3.12 s
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: Job life time (pending + execution): average 33.53 s, max 80.77
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: Shader code size: total 29.137 MiB, numShaders 2,194, average 13.599 KiB, min 1.199 KiB, max 36.605 KiB
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 164.12 s
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: Jobs were issued in 2,146 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: Average processing rate: 13.08 jobs/sec
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: Total thread time: 1,360.374 s
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: Total thread preprocess time: 92.39 s
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: Percentage time preprocessing: 6.79%
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: Effective parallelization: 8.29 (times faster than compiling all shaders on one thread). Compare with number of workers: 10 - 0.828880
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS (compiled  800 times, average 1.15 sec, max 2.95 sec, min 0.00 sec)
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    3 times, average 1.05 sec, max 1.30 sec, min 0.64 sec)
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    3 times, average 0.94 sec, max 1.09 sec, min 0.72 sec)
+[2026.12.15-23.37.51:548][ 59]LogShaderCompilers: Display:                            TMaterialCHS_IS_FNoLightMapPolicy (compiled    2 times, average 0.82 sec, max 0.93 sec, min 0.70 sec)
+[2026.12.15-23.37.51:549][ 59]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled   35 times, average 0.81 sec, max 1.46 sec, min 0.34 sec)
+[2026.12.15-23.37.51:549][ 59]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.15-23.37.51:549][ 59]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 67.83% of total time (compiled  800 times, average 1.15 sec, max 2.95 sec, min 0.00 sec)
+[2026.12.15-23.37.51:549][ 59]LogShaderCompilers: Display:                                               FHWRasterizeMS - 4.81% of total time (compiled  192 times, average 0.34 sec, max 0.57 sec, min 0.12 sec)
+[2026.12.15-23.37.51:549][ 59]LogShaderCompilers: Display:                                               FHWRasterizeVS - 3.45% of total time (compiled  120 times, average 0.39 sec, max 0.52 sec, min 0.23 sec)
+[2026.12.15-23.37.51:549][ 59]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 2.34% of total time (compiled   41 times, average 0.78 sec, max 1.50 sec, min 0.30 sec)
+[2026.12.15-23.37.51:549][ 59]LogShaderCompilers: Display:                                             FDebugViewModePS - 2.25% of total time (compiled   40 times, average 0.76 sec, max 1.28 sec, min 0.36 sec)
+[2026.12.15-23.37.51:549][ 59]LogShaderCompilers: Display: === Material stats ===
+[2026.12.15-23.37.51:549][ 59]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.15-23.37.51:549][ 59]LogShaderCompilers: Display: Materials Translated:    200
+[2026.12.15-23.37.51:549][ 59]LogShaderCompilers: Display: Material Total Translate Time: 0.16 s
+[2026.12.15-23.37.51:549][ 59]LogShaderCompilers: Display: Material Translation Only: 0.08 s (50%)
+[2026.12.15-23.37.51:549][ 59]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (1%)
+[2026.12.15-23.37.51:549][ 59]LogShaderCompilers: Display: Material Cache Hits: 22 (11%)
+[2026.12.15-23.37.51:549][ 59]LogShaderCompilers: Display: ================================================
+[2026.12.15-23.38.26:494][591]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2212.829346
+[2026.12.15-23.38.26:648][603]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.15-23.38.26:648][603]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2212.970703, Update Interval: 320.405884
+[2026.12.15-23.39.34:470][347]LogMaterialEditor: Saving and Compiling material Pan
+[2026.12.15-23.39.34:962][347]LogUObjectHash: Compacting FUObjectHashTables data took   0.66ms
+[2026.12.15-23.39.35:899][347]LogUObjectHash: Compacting FUObjectHashTables data took   0.61ms
+[2026.12.15-23.39.35:909][347]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.15-23.39.35:958][347]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Pan
+[2026.12.15-23.39.35:958][347]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/LevelPrototyping/Textures/Pan] ([1] browsable assets)...
+[2026.12.15-23.39.35:973][347]OBJ SavePackage:     Rendered thumbnail for [Material /Game/LevelPrototyping/Textures/Pan.Pan]
+[2026.12.15-23.39.35:973][347]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Pan]
+[2026.12.15-23.39.35:986][347]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Pan
+[2026.12.15-23.39.35:986][347]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Pan1485ED09460B13C0DF13F2964E3C4DB8.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Pan.uasset'
+[2026.12.15-23.39.35:997][347]LogFileHelpers: InternalPromptForCheckoutAndSave took 87.488 ms (total: 2.91 sec)
+[2026.12.15-23.39.36:074][347]LogContentValidation: Enabled validators:
+[2026.12.15-23.39.36:074][347]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.15-23.39.36:074][347]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.15-23.39.36:074][347]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.15-23.39.36:074][347]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.15-23.39.36:074][347]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.15-23.39.36:074][347]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.15-23.39.36:074][347]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.15-23.39.36:074][347]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.15-23.39.36:074][347]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.15-23.39.36:074][347]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.15-23.39.36:074][347]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.15-23.39.36:074][347]AssetCheck: /Game/LevelPrototyping/Textures/Pan Validating asset
+[2026.12.15-23.39.36:075][347]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.15-23.39.36:075][347]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.15-23.39.36:075][347]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.15-23.39.36:075][347]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.15-23.39.36:075][347]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.15-23.39.36:075][347]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.15-23.39.36:075][347]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.15-23.39.36:075][347]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.15-23.39.36:075][347]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.15-23.39.36:075][347]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.15-23.39.36:092][347]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.15-23.40.06:254][807]LogSlate: Window 'Message' being destroyed
+[2026.12.15-23.40.06:260][807]Message dialog closed, result: Yes, title: Message, text: This import will override asset 'Material /Game/LevelPrototyping/Textures/Pan.Pan', Do you want to convert this import to a re-import?
+[2026.12.15-23.40.06:333][807]LogInterchangeEngine: Display: Interchange start importing source [D:/Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/3D Modelled Assets/Pan.fbx]
+[2026.12.15-23.40.06:348][807]LogInterchangeImport: Translation (FBXSDK) of Pan.fbx in [0 min 0.014 s]
+[2026.12.15-23.40.07:950][807]LogSlate: Window 'Import Content' being destroyed
+[2026.12.15-23.40.07:972][807]LogInterchangeEngine: [Pending] Importing
+[2026.12.15-23.40.08:142][809]LogInterchangeImport: Imported (FBXSDK) of Pan.fbx in [0 min 1.808 s]
+[2026.12.15-23.40.08:142][809]LogInterchangeImport: MeshPayload (FBXSDK) of Pan.fbx, [1 652 332], in [0 min 0.003 s]
+[2026.12.15-23.40.08:157][809]LogInterchangeEngine: Warning: [D:/Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/3D Modelled Assets/Pan.fbx : '', Unknown] No smoothing group information was found for this mesh 'Mesh' in the FBX file. Please make sure to enable the 'Export Smoothing Groups' option in the FBX Exporter before exporting the file.
+[2026.12.15-23.40.08:157][809]LogInterchangeEngine: Error: [D:/Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/3D Modelled Assets/Pan.fbx : '', Unknown] There was nothing to import from the provided source data using the chosen pipeline options.
+[2026.12.15-23.40.08:157][809]LogInterchangeEngine: Display: Import Done in 0.194549 seconds.
+[2026.12.15-23.40.08:157][809]LogInterchangeEngine: [Pending] Importing - Operation Completed.
+[2026.12.15-23.40.08:157][809]LogInterchangeEngine: [Success] Import Done
+[2026.12.15-23.40.10:373][940]LogSlate: Window 'Pan' being destroyed
+[2026.12.15-23.40.10:380][940]LogSlate: Window 'Pan' being destroyed
+[2026.12.15-23.40.10:393][940]LogWorld: UWorld::CleanupWorld for World_12, bSessionEnded=true, bCleanupResources=true
+[2026.12.15-23.40.10:393][940]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.15-23.40.10:435][940]LogUObjectHash: Compacting FUObjectHashTables data took   0.59ms
+[2026.12.15-23.40.51:553][893]LogShaderCompilers: Display: ================================================
+[2026.12.15-23.40.51:553][893]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.15-23.40.51:553][893]LogShaderCompilers: Display: Total job queries 4,318, among them cache hits 1,100 (25.47%), DDC hits 324 (7.50%), Duplicates 733 (16.98%)
+[2026.12.15-23.40.51:553][893]LogShaderCompilers: Display: Tracking 2,437 distinct input hashes that result in 1,178 distinct outputs (48.34%)
+[2026.12.15-23.40.51:553][893]LogShaderCompilers: Display: RAM used: 12.58 MiB of 819.20 MiB budget. Usage: 1.54%
+[2026.12.15-23.40.51:553][893]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.15-23.40.51:553][893]LogShaderCompilers: Display: Shaders Compiled: 2,200
+[2026.12.15-23.40.51:553][893]LogShaderCompilers: Display: Jobs assigned 2,200, completed 2,200 (100%)
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Average time worker was idle: 6.18 s
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Time job spent in pending queue: average 31.99 s, longest 80.54 s
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Job execution time: average 0.73 s, max 3.12 s
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Job life time (pending + execution): average 32.72 s, max 80.77
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Shader code size: total 29.569 MiB, numShaders 2,248, average 13.469 KiB, min 1.199 KiB, max 36.605 KiB
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 169.39 s
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Jobs were issued in 2,200 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Average processing rate: 12.99 jobs/sec
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Total thread time: 1,375.203 s
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Total thread preprocess time: 93.223 s
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Percentage time preprocessing: 6.78%
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Effective parallelization: 8.12 (times faster than compiling all shaders on one thread). Compare with number of workers: 10 - 0.811833
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS (compiled  800 times, average 1.15 sec, max 2.95 sec, min 0.00 sec)
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    3 times, average 1.05 sec, max 1.30 sec, min 0.64 sec)
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    3 times, average 0.94 sec, max 1.09 sec, min 0.72 sec)
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display:                            TMaterialCHS_IS_FNoLightMapPolicy (compiled    2 times, average 0.82 sec, max 0.93 sec, min 0.70 sec)
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled   36 times, average 0.80 sec, max 1.46 sec, min 0.34 sec)
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 67.10% of total time (compiled  800 times, average 1.15 sec, max 2.95 sec, min 0.00 sec)
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display:                                               FHWRasterizeMS - 4.76% of total time (compiled  192 times, average 0.34 sec, max 0.57 sec, min 0.12 sec)
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display:                                               FHWRasterizeVS - 3.41% of total time (compiled  120 times, average 0.39 sec, max 0.52 sec, min 0.23 sec)
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 2.59% of total time (compiled   47 times, average 0.76 sec, max 1.50 sec, min 0.30 sec)
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display:                                             FDebugViewModePS - 2.25% of total time (compiled   41 times, average 0.76 sec, max 1.28 sec, min 0.36 sec)
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: === Material stats ===
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Materials Translated:    217
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Material Total Translate Time: 0.16 s
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Material Translation Only: 0.08 s (50%)
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (1%)
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: Material Cache Hits: 22 (10%)
+[2026.12.15-23.40.51:554][893]LogShaderCompilers: Display: ================================================
+[2026.12.15-23.41.02:863][841]LogAssetTools: Warning: Failed to import 'D:\Uni\Level-Design-and-Asset-Creation\Level-Design-and-Asset-Creation\3D Modelled Assets\Pan.max'. Unknown extension 'max'.
+[2026.12.15-23.41.09:982][919]LogStreaming: Display: FlushAsyncLoading(436): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.15-23.41.10:035][919]LogInterchangeEngine: Display: Interchange start importing source [D:/Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/3D Modelled Assets/Pan.fbx]
+[2026.12.15-23.41.10:053][919]LogInterchangeImport: Translation (FBXSDK) of Pan.fbx in [0 min 0.018 s]
+[2026.12.15-23.41.16:112][919]LogSlate: Window 'Import Content' being destroyed
+[2026.12.15-23.41.16:135][919]LogInterchangeEngine: [Pending] Importing
+[2026.12.15-23.41.16:245][920]LogStreaming: Display: FlushAsyncLoading(437): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.15-23.41.16:310][922]LogStaticMesh: Display: Building static mesh Pan (Required Memory Estimate: 1.015017 MB)...
+[2026.12.15-23.41.16:312][922]LogStaticMesh: Adjacency [0.00s], tris: 652, UVs 1
+[2026.12.15-23.41.16:313][922]LogStaticMesh: Clustering [0.00s]. Ratio: 1.666667
+[2026.12.15-23.41.16:313][922]LogStaticMesh: Leaves [0.00s]
+[2026.12.15-23.41.16:330][922]LogStaticMesh: Reduce [0.02s]
+[2026.12.15-23.41.16:337][922]LogStaticMesh: Fallback [0.01s], num tris: 430
+[2026.12.15-23.41.16:346][922]LogStaticMesh: Fallback [0.01s], num tris: 358
+[2026.12.15-23.41.16:346][922]LogStaticMesh: ConstrainClusters:
+[2026.12.15-23.41.16:346][922]LogStaticMesh:   Input: 16 Clusters, 1408 Triangles and 1564 Vertices
+[2026.12.15-23.41.16:346][922]LogStaticMesh:   Output without splits: 16 Clusters, 1408 Triangles and 1564 Vertices
+[2026.12.15-23.41.16:346][922]LogStaticMesh:   Output with splits: 16 Clusters, 1408 Triangles and 1564 Vertices
+[2026.12.15-23.41.16:346][922]LogStaticMesh: Material Stats - Unique Materials: 1, Fast Path Clusters: 16, Slow Path Clusters: 0, 1 Material: 16, 2 Materials: 0, 3 Materials: 0, At Least 4 Materials: 0
+[2026.12.15-23.41.16:347][922]LogStaticMesh: WritePages: 1
+[2026.12.15-23.41.16:347][922]LogStaticMesh:   Root: GPU size: 18328 bytes. 1 Pages. 18328.000 bytes per page (55.933% utilization).
+[2026.12.15-23.41.16:347][922]LogStaticMesh:   Streaming: 0 bytes.
+[2026.12.15-23.41.16:347][922]LogStaticMesh:   Page data disk size: 16264 bytes. Fixup data size: 152 bytes.
+[2026.12.15-23.41.16:347][922]LogStaticMesh:   Total GPU size: 18328 bytes, Total disk size: 16416 bytes.
+[2026.12.15-23.41.16:347][922]LogStaticMesh: Encode [0.00s]
+[2026.12.15-23.41.16:347][922]LogStaticMesh: NaniteBuild [0.03s]
+[2026.12.15-23.41.16:365][923]LogStaticMesh: Built static mesh [0.06s] /Game/LevelPrototyping/Models/Pan.Pan
+[2026.12.15-23.41.16:459][924]LogInterchangeImport: Imported (FBXSDK) of Pan.fbx in [0 min 6.424 s]
+[2026.12.15-23.41.16:459][924]LogInterchangeImport: MeshPayload (FBXSDK) of Pan.fbx, [1 652 332], in [0 min 0.004 s]
+[2026.12.15-23.41.16:463][924]LogInterchangeEngine: Display: Interchange import completed [D:/Uni/Level-Design-...n/3D Modelled Assets/Pan.fbx]
+[2026.12.15-23.41.16:468][924]LogInterchangeEngine: Warning: [D:/Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/3D Modelled Assets/Pan.fbx : 'Pan', StaticMesh] No smoothing group information was found for this mesh 'Mesh' in the FBX file. Please make sure to enable the 'Export Smoothing Groups' option in the FBX Exporter before exporting the file.
+[2026.12.15-23.41.16:468][924]LogInterchangeEngine: Display: Import Done in 0.342859 seconds.
+[2026.12.15-23.41.16:468][924]LogInterchangeEngine: [Pending] Importing - Operation Completed.
+[2026.12.15-23.41.16:468][924]LogInterchangeEngine: [Success] Import Done
+[2026.12.15-23.41.18:328][ 13]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Models/Pan.Pan
+[2026.12.15-23.41.18:328][ 13]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Models/Pan.Pan
+[2026.12.15-23.41.18:329][ 13]LogActorFactory: Actor Factory spawned StaticMesh /Game/LevelPrototyping/Models/Pan.Pan as actor: StaticMeshActor /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.StaticMeshActor_3
+[2026.12.15-23.41.19:134][ 97]LogUObjectHash: Compacting FUObjectHashTables data took   0.40ms
+[2026.12.15-23.41.19:139][ 97]LogEditorActor: Deleted 0 Actors (0.026 secs)
+[2026.12.15-23.41.19:143][ 97]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Models/Pan.Pan
+[2026.12.15-23.41.19:143][ 97]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Models/Pan.Pan
+[2026.12.15-23.41.19:145][ 97]LogActorFactory: Actor Factory spawned StaticMesh /Game/LevelPrototyping/Models/Pan.Pan as actor: StaticMeshActor /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.StaticMeshActor_UAID_10FFE003F33AAF1E03_1878324320
+[2026.12.15-23.41.32:295][577]LogMaterial: Display: Material /Game/LevelPrototyping/Textures/Pan.Pan needed to set usage flag Nanite
+[2026.12.15-23.41.40:498][438]Cmd: DELETE
+[2026.12.15-23.41.40:498][438]Cmd: ACTOR DELETE
+[2026.12.15-23.41.40:501][438]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.15-23.41.40:519][438]LogUObjectHash: Compacting FUObjectHashTables data took   0.23ms
+[2026.12.15-23.41.40:522][438]LogEditorActor: Deleted 1 Actors (0.025 secs)
+[2026.12.15-23.41.41:073][492]Cmd: DELETE
+[2026.12.15-23.41.41:073][492]Cmd: ACTOR DELETE
+[2026.12.15-23.41.41:075][492]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.15-23.41.41:093][492]LogUObjectHash: Compacting FUObjectHashTables data took   0.30ms
+[2026.12.15-23.41.41:096][492]LogEditorActor: Deleted 1 Actors (0.021 secs)
+[2026.12.15-23.41.44:288][858]Cmd: DELETE
+[2026.12.15-23.41.44:288][858]Cmd: ACTOR DELETE
+[2026.12.15-23.41.44:289][858]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.15-23.41.44:309][858]LogUObjectHash: Compacting FUObjectHashTables data took   0.29ms
+[2026.12.15-23.41.44:311][858]LogEditorActor: Deleted 1 Actors (0.023 secs)
+[2026.12.15-23.41.44:790][909]Cmd: DELETE
+[2026.12.15-23.41.44:790][909]Cmd: ACTOR DELETE
+[2026.12.15-23.41.44:791][909]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.15-23.41.44:810][909]LogUObjectHash: Compacting FUObjectHashTables data took   0.23ms
+[2026.12.15-23.41.44:812][909]LogEditorActor: Deleted 1 Actors (0.022 secs)
+[2026.12.15-23.41.45:295][959]Cmd: DELETE
+[2026.12.15-23.41.45:296][959]Cmd: ACTOR DELETE
+[2026.12.15-23.41.45:297][959]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.15-23.41.45:318][959]LogUObjectHash: Compacting FUObjectHashTables data took   0.30ms
+[2026.12.15-23.41.45:320][959]LogEditorActor: Deleted 1 Actors (0.025 secs)
+[2026.12.15-23.42.30:868][756]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.15-23.42.31:020][756]LogUObjectHash: Compacting FUObjectHashTables data took   0.66ms
+[2026.12.15-23.42.31:043][756]LogUObjectHash: Compacting FUObjectHashTables data took   0.28ms
+[2026.12.15-23.42.31:066][756]LogUObjectHash: Compacting FUObjectHashTables data took   0.28ms
+[2026.12.15-23.42.31:076][756]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/FM/CYSM4XZABQNAVS182WQZSS
+[2026.12.15-23.42.31:082][756]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/FM/CYSM4XZABQNAVS182WQZSS
+[2026.12.15-23.42.31:082][756]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/CYSM4XZABQNAVS182WQZSSE9F5297D4AA871E64CD098B00EAE54D5.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/FM/CYSM4XZABQNAVS182WQZSS.uasset'
+[2026.12.15-23.42.31:094][756]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/J1/2VID8WSDKMX3Z38955KZHT
+[2026.12.15-23.42.31:100][756]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/J1/2VID8WSDKMX3Z38955KZHT
+[2026.12.15-23.42.31:100][756]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/2VID8WSDKMX3Z38955KZHT16C1EF254E388C1219A098B6D96325DC.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/J1/2VID8WSDKMX3Z38955KZHT.uasset'
+[2026.12.15-23.42.31:117][756]LogFileHelpers: InternalPromptForCheckoutAndSave took 248.813 ms (total: 3.16 sec)
+[2026.12.15-23.42.31:198][756]LogContentValidation: Enabled validators:
+[2026.12.15-23.42.31:198][756]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.15-23.42.31:198][756]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.15-23.42.31:198][756]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.15-23.42.31:198][756]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.15-23.42.31:198][756]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.15-23.42.31:198][756]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.15-23.42.31:198][756]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.15-23.42.31:198][756]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.15-23.42.31:198][756]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.15-23.42.31:198][756]LogContentValidation: Display: Starting to validate 1 assets (2 associated objects such as actors)
+[2026.12.15-23.42.31:198][756]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.15-23.42.31:198][756]AssetCheck: /Game/FirstPerson/Lvl_FirstPerson Validating asset
+[2026.12.15-23.42.31:199][756]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.15-23.42.31:199][756]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.15-23.42.31:199][756]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.15-23.42.31:199][756]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.15-23.42.31:199][756]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.15-23.42.31:199][756]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.15-23.42.31:199][756]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.15-23.42.31:199][756]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.15-23.42.31:199][756]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.15-23.42.31:199][756]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.15-23.42.31:242][756]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/SourceControl/UncontrolledChangelists.json
