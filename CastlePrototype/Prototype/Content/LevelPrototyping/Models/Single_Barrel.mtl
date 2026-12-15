@@ -1,9 +1,0 @@
-# Single_Barrel, exported by TextureCraft
-
-newmtl Default
-Kd 1 1 1
-map_Kd Single_Barrel_Default_BaseColor.png
-map_Pr Single_Barrel_Default_Roughness.png
-map_Pm Single_Barrel_Default_Metallic.png
-norm Single_Barrel_Default_Normal.png
-map_Bump Single_Barrel_Default_Normal.png
