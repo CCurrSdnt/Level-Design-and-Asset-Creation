@@ -1,0 +1,9 @@
+# Copper_Pot, exported by TextureCraft
+
+newmtl Default
+Kd 1 1 1
+map_Kd Copper_Pot_Default_BaseColor.png
+map_Pr Copper_Pot_Default_Roughness.png
+map_Pm Copper_Pot_Default_Metallic.png
+norm Copper_Pot_Default_Normal.png
+map_Bump Copper_Pot_Default_Normal.png
