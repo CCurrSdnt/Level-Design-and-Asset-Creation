@@ -1,0 +1,9 @@
+# Table, exported by TextureCraft
+
+newmtl Default
+Kd 1 1 1
+map_Kd Table_Default_BaseColor.png
+map_Pr Table_Default_Roughness.png
+map_Pm Table_Default_Metallic.png
+norm Table_Default_Normal.png
+map_Bump Table_Default_Normal.png
