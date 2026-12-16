@@ -3914,3 +3914,593 @@ FPackageName: Skipped package /Game/LevelPrototyping/Textures/mesh_Default_Occlu
 [2026.12.16-00.22.26:629][418]LogWorld: UWorld::CleanupWorld for World_16, bSessionEnded=true, bCleanupResources=true
 [2026.12.16-00.22.26:630][418]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
 [2026.12.16-00.22.26:671][418]LogUObjectHash: Compacting FUObjectHashTables data took   0.54ms
+[2026.12.16-00.22.54:426][766]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1678.121948
+[2026.12.16-00.22.54:569][783]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-00.22.54:569][783]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1678.255371, Update Interval: 339.469604
+[2026.12.16-00.23.22:034][407]LogStreaming: Display: FlushAsyncLoading(551): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.16-00.23.22:112][407]LogInterchangeEngine: Display: Interchange start importing source [D:/Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/3D Modelled Assets/Table.fbx]
+[2026.12.16-00.23.22:298][407]LogInterchangeImport: Translation (FBXSDK) of Table.fbx in [0 min 0.125 s]
+[2026.12.16-00.23.25:051][407]LogSlate: Window 'Import Content' being destroyed
+[2026.12.16-00.23.25:073][407]LogInterchangeEngine: [Pending] Importing
+[2026.12.16-00.23.25:208][408]LogInterchangePipeline: The Interchange mesh pipeline does not include build property bOptimizeForInstancing.
+[2026.12.16-00.23.25:208][408]LogInterchangePipeline: UInterchangeGenericMeshPipeline: The generic pipeline does not cover all skeletal mesh build options.
+[2026.12.16-00.23.25:425][410]LogStreaming: Display: FlushAsyncLoading(553): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.16-00.23.25:671][413]LogStaticMesh: Display: Building static mesh Table (Required Memory Estimate: 0.105403 MB)...
+[2026.12.16-00.23.25:825][430]LogStaticMesh: Adjacency [0.00s], tris: 60, UVs 1
+[2026.12.16-00.23.25:825][430]LogStaticMesh: Clustering [0.00s]. Ratio: 1.000000
+[2026.12.16-00.23.25:827][430]LogStaticMesh: Leaves [0.00s]
+[2026.12.16-00.23.25:827][430]LogStaticMesh: Reduce [0.00s]
+[2026.12.16-00.23.25:834][431]LogStaticMesh: Fallback [0.01s], num tris: 60
+[2026.12.16-00.23.25:834][431]LogStaticMesh: Fallback [0.00s], num tris: 60
+[2026.12.16-00.23.25:835][431]LogStaticMesh: ConstrainClusters:
+[2026.12.16-00.23.25:835][431]LogStaticMesh:   Input: 1 Clusters, 60 Triangles and 120 Vertices
+[2026.12.16-00.23.25:835][431]LogStaticMesh:   Output without splits: 1 Clusters, 60 Triangles and 120 Vertices
+[2026.12.16-00.23.25:835][431]LogStaticMesh:   Output with splits: 1 Clusters, 60 Triangles and 120 Vertices
+[2026.12.16-00.23.25:835][431]LogStaticMesh: Material Stats - Unique Materials: 1, Fast Path Clusters: 1, Slow Path Clusters: 0, 1 Material: 1, 2 Materials: 0, 3 Materials: 0, At Least 4 Materials: 0
+[2026.12.16-00.23.25:835][431]LogStaticMesh: WritePages: 1
+[2026.12.16-00.23.25:835][431]LogStaticMesh:   Root: GPU size: 1308 bytes. 1 Pages. 1308.000 bytes per page (3.992% utilization).
+[2026.12.16-00.23.25:835][431]LogStaticMesh:   Streaming: 0 bytes.
+[2026.12.16-00.23.25:835][431]LogStaticMesh:   Page data disk size: 1752 bytes. Fixup data size: 56 bytes.
+[2026.12.16-00.23.25:835][431]LogStaticMesh:   Total GPU size: 1308 bytes, Total disk size: 1808 bytes.
+[2026.12.16-00.23.25:835][431]LogStaticMesh: Encode [0.00s]
+[2026.12.16-00.23.25:835][431]LogStaticMesh: NaniteBuild [0.11s]
+[2026.12.16-00.23.25:848][433]LogStaticMesh: Built static mesh [0.18s] /Game/LevelPrototyping/Textures/Table/Table.Table
+[2026.12.16-00.23.26:005][434]LogInterchangeImport: Imported (FBXSDK) of Table.fbx in [0 min 3.832 s]
+[2026.12.16-00.23.26:005][434]LogInterchangeImport: MeshPayload (FBXSDK) of Table.fbx, [1 60 40], in [0 min 0.042 s]
+[2026.12.16-00.23.26:019][434]LogInterchangeEngine: Display: Interchange import completed [D:/Uni/Level-Design-...n/3D Modelled Assets/Table.fbx]
+[2026.12.16-00.23.26:023][434]LogInterchangeEngine: Warning: [D:/Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/3D Modelled Assets/Table.fbx : 'Table', StaticMesh] No smoothing group information was found for this mesh 'Mesh' in the FBX file. Please make sure to enable the 'Export Smoothing Groups' option in the FBX Exporter before exporting the file.
+[2026.12.16-00.23.26:023][434]LogInterchangeEngine: Display: Import Done in 0.957024 seconds.
+[2026.12.16-00.23.26:023][434]LogInterchangeEngine: [Pending] Importing - Operation Completed.
+[2026.12.16-00.23.26:023][434]LogInterchangeEngine: [Success] Import Done
+[2026.12.16-00.23.27:241][531]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Textures/Table/Table.Table
+[2026.12.16-00.23.27:242][531]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Textures/Table/Table.Table
+[2026.12.16-00.23.27:243][531]LogActorFactory: Actor Factory spawned StaticMesh /Game/LevelPrototyping/Textures/Table/Table.Table as actor: StaticMeshActor /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.StaticMeshActor_1
+[2026.12.16-00.23.28:167][614]LogUObjectHash: Compacting FUObjectHashTables data took   0.92ms
+[2026.12.16-00.23.28:169][614]LogEditorActor: Deleted 0 Actors (0.107 secs)
+[2026.12.16-00.23.28:175][614]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Textures/Table/Table.Table
+[2026.12.16-00.23.28:175][614]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Textures/Table/Table.Table
+[2026.12.16-00.23.28:202][614]LogActorFactory: Actor Factory spawned StaticMesh /Game/LevelPrototyping/Textures/Table/Table.Table as actor: StaticMeshActor /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.StaticMeshActor_UAID_10FFE003F33AB21E03_1186130839
+[2026.12.16-00.24.47:160][905]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.16-00.24.47:227][905]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.16-00.24.47:227][905]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.12.16-00.24.47:235][905]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 7.906 ms
+[2026.12.16-00.24.47:316][905]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.16-00.24.47:364][905]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.16-00.24.47:388][905]LogPlayLevel: Display: Creating online subsystem for client :Context_18
+[2026.12.16-00.24.47:395][905]LogOnline: OSS: Created online subsystem instance for: :Context_18
+[2026.12.16-00.24.47:476][906]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.16-00.24.47:496][906]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.16-00.24.47:497][906]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 1.210 ms
+[2026.12.16-00.24.47:497][906]LogPlayLevel: PIE: StaticDuplicateObject took: (0.020799s)
+[2026.12.16-00.24.47:497][906]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.020956s)
+[2026.12.16-00.24.47:566][906]LogUObjectHash: Compacting FUObjectHashTables data took   0.91ms
+[2026.12.16-00.24.47:574][906]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.12.16-00.24.47:601][906]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.16-00.24.47:601][906]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.16-00.24.47:611][906]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.16-00.24.47:611][906]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.16-00.24.47:613][906]LogWorldPartition: Display: WorldPartition initialize took 12.536 ms (total: 437.424 ms)
+[2026.12.16-00.24.47:616][906]LogPlayLevel: PIE: World Init took: (0.041445s)
+[2026.12.16-00.24.47:622][906]LogAudio: Display: Creating Audio Device:                 Id: 2, Scope: Unique, Realtime: True
+[2026.12.16-00.24.47:622][906]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.16-00.24.47:622][906]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.16-00.24.47:622][906]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.16-00.24.47:623][906]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.16-00.24.47:623][906]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.16-00.24.47:623][906]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.16-00.24.47:623][906]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.16-00.24.47:623][906]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.16-00.24.47:623][906]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.16-00.24.47:623][906]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.16-00.24.47:623][906]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.16-00.24.47:623][906]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.16-00.24.47:623][906]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.16-00.24.47:646][906]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Speakers (6- USB Audio Device)'
+[2026.12.16-00.24.47:647][906]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone (6- USB Audio Device)'
+[2026.12.16-00.24.47:650][906]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Speakers (6- USB Audio Device)'
+[2026.12.16-00.24.47:652][906]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone (6- USB Audio Device)'
+[2026.12.16-00.24.47:655][906]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (6- USB Audio Device)'
+[2026.12.16-00.24.47:656][906]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone (6- USB Audio Device)'
+[2026.12.16-00.24.47:663][906]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.16-00.24.47:663][906]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.16-00.24.47:663][906]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.16-00.24.47:664][906]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.16-00.24.47:669][906]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.16-00.24.47:669][906]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.16-00.24.47:669][906]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.16-00.24.47:669][906]LogAudioMixer: Display: Using Audio Hardware Device Speakers (6- USB Audio Device)
+[2026.12.16-00.24.47:669][906]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.16-00.24.47:669][906]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.16-00.24.47:669][906]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.16-00.24.47:670][906]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=2
+[2026.12.16-00.24.47:672][906]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=2
+[2026.12.16-00.24.47:676][906]LogInit: FAudioDevice initialized with ID 2.
+[2026.12.16-00.24.47:676][906]LogAudio: Display: Audio Device (ID: 2) registered with world 'Lvl_FirstPerson'.
+[2026.12.16-00.24.47:676][906]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 2
+[2026.12.16-00.24.47:696][906]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.16-00.24.47:772][906]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.16-00.24.47:782][906]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 0) at 2026.12.16-00.24.47
+[2026.12.16-00.24.47:792][906]LogWorld: Bringing up level for play took: 0.013435
+[2026.12.16-00.24.47:907][906]LogWindows: WindowsPlatformFeatures enabled
+[2026.12.16-00.24.47:909][906]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.16-00.24.47:910][906]LogModuleManager: InternalLoadLibrary: 'Voice' ('D:/Unreal Engine/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Voice.dll')
+[2026.12.16-00.24.47:926][906]LogModuleManager: InternalLoadLibrary: 'MovieSceneCapture' ('D:/Unreal Engine/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MovieSceneCapture.dll')
+[2026.12.16-00.24.48:372][906]PIE: Server logged in
+[2026.12.16-00.24.48:379][906]PIE: Play in editor total start time 1.188 seconds.
+[2026.12.16-00.24.48:630][907]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.16-00.24.53:233][422]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.16-00.24.53:233][422]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.16-00.24.53:254][422]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-00.24.53:267][422]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.24.53:267][422]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.12.16-00.24.53:283][422]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.16-00.24.53:285][422]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.24.53:320][422]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.16-00.24.53:377][422]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 2
+[2026.12.16-00.24.53:414][422]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=2, StreamState=4
+[2026.12.16-00.24.53:425][422]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.16-00.24.53:479][422]LogUObjectHash: Compacting FUObjectHashTables data took   1.06ms
+[2026.12.16-00.24.53:568][423]LogPlayLevel: Display: Destroying online subsystem :Context_18
+[2026.12.16-00.25.04:746][727]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.16-00.25.04:752][727]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.16-00.25.04:752][727]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.12.16-00.25.04:753][727]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 457 us (total: 8.363 ms)
+[2026.12.16-00.25.04:753][727]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.16-00.25.04:753][727]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.16-00.25.04:753][727]LogPlayLevel: Display: Creating online subsystem for client :Context_19
+[2026.12.16-00.25.04:755][727]LogOnline: OSS: Created online subsystem instance for: :Context_19
+[2026.12.16-00.25.04:767][728]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.16-00.25.04:770][728]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.16-00.25.04:771][728]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 319 us (total: 1.529 ms)
+[2026.12.16-00.25.04:771][728]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002620s)
+[2026.12.16-00.25.04:771][728]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.002668s)
+[2026.12.16-00.25.04:788][728]LogUObjectHash: Compacting FUObjectHashTables data took   0.50ms
+[2026.12.16-00.25.04:790][728]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.12.16-00.25.04:791][728]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.16-00.25.04:791][728]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.16-00.25.04:791][728]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.16-00.25.04:791][728]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.16-00.25.04:792][728]LogWorldPartition: Display: WorldPartition initialize took 570 us (total: 437.994 ms)
+[2026.12.16-00.25.04:792][728]LogPlayLevel: PIE: World Init took: (0.002647s)
+[2026.12.16-00.25.04:792][728]LogAudio: Display: Creating Audio Device:                 Id: 3, Scope: Unique, Realtime: True
+[2026.12.16-00.25.04:792][728]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.16-00.25.04:792][728]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.16-00.25.04:792][728]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.16-00.25.04:792][728]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.16-00.25.04:792][728]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.16-00.25.04:792][728]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.16-00.25.04:792][728]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.16-00.25.04:792][728]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.16-00.25.04:792][728]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.16-00.25.04:792][728]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.16-00.25.04:792][728]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.16-00.25.04:792][728]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.16-00.25.04:792][728]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.16-00.25.04:799][728]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Speakers (6- USB Audio Device)'
+[2026.12.16-00.25.04:800][728]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone (6- USB Audio Device)'
+[2026.12.16-00.25.04:801][728]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Speakers (6- USB Audio Device)'
+[2026.12.16-00.25.04:802][728]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone (6- USB Audio Device)'
+[2026.12.16-00.25.04:803][728]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (6- USB Audio Device)'
+[2026.12.16-00.25.04:804][728]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone (6- USB Audio Device)'
+[2026.12.16-00.25.04:808][728]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.16-00.25.04:808][728]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.16-00.25.04:808][728]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.16-00.25.04:808][728]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.16-00.25.04:810][728]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.16-00.25.04:810][728]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.16-00.25.04:810][728]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.16-00.25.04:810][728]LogAudioMixer: Display: Using Audio Hardware Device Speakers (6- USB Audio Device)
+[2026.12.16-00.25.04:810][728]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.16-00.25.04:810][728]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.16-00.25.04:810][728]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.16-00.25.04:811][728]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=3
+[2026.12.16-00.25.04:813][728]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=3
+[2026.12.16-00.25.04:814][728]LogInit: FAudioDevice initialized with ID 3.
+[2026.12.16-00.25.04:814][728]LogAudio: Display: Audio Device (ID: 3) registered with world 'Lvl_FirstPerson'.
+[2026.12.16-00.25.04:814][728]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 3
+[2026.12.16-00.25.04:833][728]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.16-00.25.04:841][728]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.16-00.25.04:843][728]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 0) at 2026.12.16-00.25.04
+[2026.12.16-00.25.04:843][728]LogWorld: Bringing up level for play took: 0.001236
+[2026.12.16-00.25.04:844][728]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.16-00.25.04:847][728]PIE: Server logged in
+[2026.12.16-00.25.04:849][728]PIE: Play in editor total start time 0.098 seconds.
+[2026.12.16-00.25.04:948][729]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: ================================================
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Total job queries 1,443, among them cache hits 328 (22.73%), DDC hits 310 (21.48%), Duplicates 109 (7.55%)
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Tracking 425 distinct input hashes that result in 262 distinct outputs (61.65%)
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: RAM used: 3.57 MiB of 819.20 MiB budget. Usage: 0.44%
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Shaders Compiled: 935
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Jobs assigned 935, completed 935 (100%)
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Average time worker was idle: 14.62 s
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Time job spent in pending queue: average 0.06 s, longest 0.26 s
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Job execution time: average 0.33 s, max 1.25 s
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Job life time (pending + execution): average 0.38 s, max 1.48
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Shader code size: total 7.448 MiB, numShaders 935, average 8.157 KiB, min 3.527 KiB, max 26.398 KiB
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 91.39 s
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Jobs were issued in 935 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Average processing rate: 10.23 jobs/sec
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Total thread time: 208.092 s
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Total thread preprocess time: 27.786 s
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Percentage time preprocessing: 13.35%
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Effective parallelization: 2.28 (times faster than compiling all shaders on one thread). Compare with number of workers: 10 - 0.227707
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    4 times, average 0.61 sec, max 0.66 sec, min 0.54 sec)
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled   10 times, average 0.56 sec, max 0.77 sec, min 0.44 sec)
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    4 times, average 0.55 sec, max 0.62 sec, min 0.48 sec)
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled    8 times, average 0.51 sec, max 0.64 sec, min 0.39 sec)
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled  135 times, average 0.49 sec, max 0.88 sec, min 0.36 sec)
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 31.73% of total time (compiled  135 times, average 0.49 sec, max 0.88 sec, min 0.36 sec)
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 24.03% of total time (compiled  268 times, average 0.19 sec, max 0.39 sec, min 0.12 sec)
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 17.33% of total time (compiled  243 times, average 0.15 sec, max 0.22 sec, min 0.11 sec)
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display:                                                 FLumenCardPS - 10.82% of total time (compiled  132 times, average 0.17 sec, max 0.62 sec, min 0.10 sec)
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display:                                                 FLumenCardVS - 9.06% of total time (compiled  129 times, average 0.15 sec, max 0.22 sec, min 0.11 sec)
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: === Material stats ===
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Materials Translated:    670
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Material Total Translate Time: 1.13 s
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Material Translation Only: 0.15 s (13%)
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: Material Cache Hits: 9 (1%)
+[2026.12.16-00.25.05:670][811]LogShaderCompilers: Display: ================================================
+[2026.12.16-00.25.08:561][153]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.16-00.25.08:562][153]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.16-00.25.08:562][153]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-00.25.08:562][153]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.25.08:563][153]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.12.16-00.25.08:565][153]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.16-00.25.08:569][153]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.25.08:607][153]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.16-00.25.08:608][153]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 3
+[2026.12.16-00.25.08:608][153]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=3, StreamState=4
+[2026.12.16-00.25.08:614][153]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.16-00.25.08:642][153]LogUObjectHash: Compacting FUObjectHashTables data took   1.53ms
+[2026.12.16-00.25.08:699][154]LogPlayLevel: Display: Destroying online subsystem :Context_19
+[2026.12.16-00.25.17:145][ 87]LogMaterial: Display: Material /Game/LevelPrototyping/Textures/Table/M_Table.M_Table needed to set usage flag Nanite
+[2026.12.16-00.26.02:612][248]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-00.26.02:659][248]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/J1/2VID8WSDKMX3Z38955KZHT
+[2026.12.16-00.26.02:666][248]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/J1/2VID8WSDKMX3Z38955KZHT
+[2026.12.16-00.26.02:666][248]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/2VID8WSDKMX3Z38955KZHT8C76C4C14CEE7C5C3AEDF7A6EDF9A95C.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/J1/2VID8WSDKMX3Z38955KZHT.uasset'
+[2026.12.16-00.26.02:668][248]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/U4/QTP8YD9W8BPX0XZKEXUXAA
+[2026.12.16-00.26.02:676][248]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/U4/QTP8YD9W8BPX0XZKEXUXAA
+[2026.12.16-00.26.02:676][248]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/QTP8YD9W8BPX0XZKEXUXAA21E3C3BE4EBBDA6AA4817EB9430B64A9.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/U4/QTP8YD9W8BPX0XZKEXUXAA.uasset'
+[2026.12.16-00.26.02:688][248]LogFileHelpers: InternalPromptForCheckoutAndSave took 76.388 ms (total: 3.61 sec)
+[2026.12.16-00.26.02:771][248]LogContentValidation: Enabled validators:
+[2026.12.16-00.26.02:771][248]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-00.26.02:771][248]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.16-00.26.02:771][248]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-00.26.02:771][248]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-00.26.02:771][248]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-00.26.02:771][248]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-00.26.02:771][248]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-00.26.02:772][248]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.16-00.26.02:772][248]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.16-00.26.02:772][248]LogContentValidation: Display: Starting to validate 1 assets (2 associated objects such as actors)
+[2026.12.16-00.26.02:772][248]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.16-00.26.02:772][248]AssetCheck: /Game/FirstPerson/Lvl_FirstPerson Validating asset
+[2026.12.16-00.26.02:772][248]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.16-00.26.02:772][248]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.16-00.26.02:772][248]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.16-00.26.02:773][248]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.16-00.26.02:773][248]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.16-00.26.02:773][248]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.16-00.26.02:773][248]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.16-00.26.02:773][248]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.16-00.26.02:773][248]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.16-00.26.02:773][248]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.16-00.26.02:817][248]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.16-00.26.35:891][907]LogStreaming: Display: FlushAsyncLoading(554): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.16-00.26.35:948][907]LogInterchangeEngine: Display: Interchange start importing source [D:/Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/3D Modelled Assets/Single Barrel.fbx]
+[2026.12.16-00.26.35:993][907]LogInterchangeImport: Translation (FBXSDK) of Single Barrel.fbx in [0 min 0.016 s]
+[2026.12.16-00.26.37:589][907]LogSlate: Window 'Import Content' being destroyed
+[2026.12.16-00.26.37:607][907]LogInterchangeEngine: [Pending] Importing
+[2026.12.16-00.26.37:713][908]LogStreaming: Display: FlushAsyncLoading(555): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.16-00.26.37:785][910]LogStaticMesh: Display: Building static mesh Single_Barrel (Required Memory Estimate: 1.63234 MB)...
+[2026.12.16-00.26.37:802][910]LogStaticMesh: Adjacency [0.01s], tris: 1006, UVs 1
+[2026.12.16-00.26.37:829][911]LogStaticMesh: Clustering [0.03s]. Ratio: 1.000000
+[2026.12.16-00.26.37:830][911]LogStaticMesh: Leaves [0.00s]
+[2026.12.16-00.26.37:881][912]LogStaticMesh: Reduce [0.05s]
+[2026.12.16-00.26.37:887][912]LogStaticMesh: Fallback [0.01s], num tris: 942
+[2026.12.16-00.26.37:905][912]LogStaticMesh: Fallback [0.02s], num tris: 442
+[2026.12.16-00.26.37:906][912]LogStaticMesh: ConstrainClusters:
+[2026.12.16-00.26.37:906][912]LogStaticMesh:   Input: 15 Clusters, 1888 Triangles and 2588 Vertices
+[2026.12.16-00.26.37:906][912]LogStaticMesh:   Output without splits: 15 Clusters, 1888 Triangles and 2588 Vertices
+[2026.12.16-00.26.37:906][912]LogStaticMesh:   Output with splits: 15 Clusters, 1888 Triangles and 2588 Vertices
+[2026.12.16-00.26.37:906][912]LogStaticMesh: Material Stats - Unique Materials: 1, Fast Path Clusters: 15, Slow Path Clusters: 0, 1 Material: 15, 2 Materials: 0, 3 Materials: 0, At Least 4 Materials: 0
+[2026.12.16-00.26.37:907][912]LogStaticMesh: WritePages: 1
+[2026.12.16-00.26.37:907][912]LogStaticMesh:   Root: GPU size: 28028 bytes. 1 Pages. 28028.000 bytes per page (85.535% utilization).
+[2026.12.16-00.26.37:907][912]LogStaticMesh:   Streaming: 0 bytes.
+[2026.12.16-00.26.37:907][912]LogStaticMesh:   Page data disk size: 23612 bytes. Fixup data size: 152 bytes.
+[2026.12.16-00.26.37:907][912]LogStaticMesh:   Total GPU size: 28028 bytes, Total disk size: 23764 bytes.
+[2026.12.16-00.26.37:907][912]LogStaticMesh: Encode [0.00s]
+[2026.12.16-00.26.37:907][912]LogStaticMesh: NaniteBuild [0.11s]
+[2026.12.16-00.26.37:928][913]LogStaticMesh: Built static mesh [0.14s] /Game/LevelPrototyping/Textures/Barrel/Single_Barrel.Single_Barrel
+[2026.12.16-00.26.38:025][914]LogInterchangeImport: Imported (FBXSDK) of Single Barrel.fbx in [0 min 2.049 s]
+[2026.12.16-00.26.38:025][914]LogInterchangeImport: MeshPayload (FBXSDK) of Single Barrel.fbx, [1 1042 523], in [0 min 0.004 s]
+[2026.12.16-00.26.38:028][914]LogInterchangeEngine: Display: Interchange import completed [D:/Uni/Level-Design-...n/3D Modelled Assets/Single Barrel.fbx]
+[2026.12.16-00.26.38:031][914]LogInterchangeEngine: Warning: [D:/Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/3D Modelled Assets/Single Barrel.fbx : 'Single_Barrel', StaticMesh] No smoothing group information was found for this mesh 'Mesh' in the FBX file. Please make sure to enable the 'Export Smoothing Groups' option in the FBX Exporter before exporting the file.
+[2026.12.16-00.26.38:031][914]LogInterchangeEngine: Display: Import Done in 0.431427 seconds.
+[2026.12.16-00.26.38:031][914]LogInterchangeEngine: [Pending] Importing - Operation Completed.
+[2026.12.16-00.26.38:031][914]LogInterchangeEngine: [Success] Import Done
+[2026.12.16-00.26.41:174][202]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Textures/Barrel/Single_Barrel.Single_Barrel
+[2026.12.16-00.26.41:174][202]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Textures/Barrel/Single_Barrel.Single_Barrel
+[2026.12.16-00.26.41:174][202]LogActorFactory: Actor Factory spawned StaticMesh /Game/LevelPrototyping/Textures/Barrel/Single_Barrel.Single_Barrel as actor: StaticMeshActor /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.StaticMeshActor_2
+[2026.12.16-00.26.42:372][330]LogUObjectHash: Compacting FUObjectHashTables data took   0.43ms
+[2026.12.16-00.26.42:377][330]LogEditorActor: Deleted 0 Actors (0.022 secs)
+[2026.12.16-00.26.42:382][330]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Textures/Barrel/Single_Barrel.Single_Barrel
+[2026.12.16-00.26.42:382][330]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Textures/Barrel/Single_Barrel.Single_Barrel
+[2026.12.16-00.26.42:383][330]LogActorFactory: Actor Factory spawned StaticMesh /Game/LevelPrototyping/Textures/Barrel/Single_Barrel.Single_Barrel as actor: StaticMeshActor /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.StaticMeshActor_UAID_10FFE003F33AB21E03_1380337840
+[2026.12.16-00.26.58:069][112]LogMaterial: Display: Material /Game/LevelPrototyping/Textures/Barrel/M_Barrel.M_Barrel needed to set usage flag Nanite
+[2026.12.16-00.27.14:887][ 72]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.16-00.27.14:891][ 72]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.16-00.27.14:891][ 72]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.12.16-00.27.14:892][ 72]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 541 us (total: 8.905 ms)
+[2026.12.16-00.27.14:892][ 72]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.16-00.27.14:892][ 72]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.16-00.27.14:892][ 72]LogPlayLevel: Display: Creating online subsystem for client :Context_20
+[2026.12.16-00.27.14:895][ 72]LogOnline: OSS: Created online subsystem instance for: :Context_20
+[2026.12.16-00.27.14:909][ 73]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.16-00.27.14:912][ 73]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.16-00.27.14:912][ 73]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 321 us (total: 1.850 ms)
+[2026.12.16-00.27.14:912][ 73]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002806s)
+[2026.12.16-00.27.14:912][ 73]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.002852s)
+[2026.12.16-00.27.14:931][ 73]LogUObjectHash: Compacting FUObjectHashTables data took   0.44ms
+[2026.12.16-00.27.14:934][ 73]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.12.16-00.27.14:936][ 73]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.16-00.27.14:936][ 73]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.16-00.27.14:936][ 73]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.16-00.27.14:936][ 73]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.16-00.27.14:936][ 73]LogWorldPartition: Display: WorldPartition initialize took 618 us (total: 438.613 ms)
+[2026.12.16-00.27.14:936][ 73]LogPlayLevel: PIE: World Init took: (0.002639s)
+[2026.12.16-00.27.14:936][ 73]LogAudio: Display: Creating Audio Device:                 Id: 4, Scope: Unique, Realtime: True
+[2026.12.16-00.27.14:936][ 73]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.16-00.27.14:936][ 73]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.16-00.27.14:936][ 73]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.16-00.27.14:936][ 73]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.16-00.27.14:936][ 73]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.16-00.27.14:936][ 73]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.16-00.27.14:936][ 73]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.16-00.27.14:936][ 73]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.16-00.27.14:937][ 73]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.16-00.27.14:937][ 73]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.16-00.27.14:937][ 73]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.16-00.27.14:937][ 73]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.16-00.27.14:937][ 73]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.16-00.27.14:944][ 73]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Speakers (6- USB Audio Device)'
+[2026.12.16-00.27.14:945][ 73]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone (6- USB Audio Device)'
+[2026.12.16-00.27.14:946][ 73]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Speakers (6- USB Audio Device)'
+[2026.12.16-00.27.14:947][ 73]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone (6- USB Audio Device)'
+[2026.12.16-00.27.14:948][ 73]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (6- USB Audio Device)'
+[2026.12.16-00.27.14:949][ 73]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone (6- USB Audio Device)'
+[2026.12.16-00.27.14:953][ 73]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.16-00.27.14:953][ 73]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.16-00.27.14:953][ 73]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.16-00.27.14:953][ 73]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.16-00.27.14:956][ 73]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.16-00.27.14:956][ 73]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.16-00.27.14:956][ 73]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.16-00.27.14:956][ 73]LogAudioMixer: Display: Using Audio Hardware Device Speakers (6- USB Audio Device)
+[2026.12.16-00.27.14:956][ 73]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.16-00.27.14:956][ 73]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.16-00.27.14:956][ 73]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.16-00.27.14:956][ 73]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=4
+[2026.12.16-00.27.14:958][ 73]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=4
+[2026.12.16-00.27.14:960][ 73]LogInit: FAudioDevice initialized with ID 4.
+[2026.12.16-00.27.14:960][ 73]LogAudio: Display: Audio Device (ID: 4) registered with world 'Lvl_FirstPerson'.
+[2026.12.16-00.27.14:960][ 73]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 4
+[2026.12.16-00.27.14:960][ 73]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.16-00.27.14:965][ 73]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.16-00.27.14:966][ 73]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 0) at 2026.12.16-00.27.14
+[2026.12.16-00.27.14:966][ 73]LogWorld: Bringing up level for play took: 0.000917
+[2026.12.16-00.27.14:967][ 73]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.16-00.27.14:971][ 73]PIE: Server logged in
+[2026.12.16-00.27.14:974][ 73]PIE: Play in editor total start time 0.082 seconds.
+[2026.12.16-00.27.15:054][ 74]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.16-00.27.29:561][802]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.16-00.27.29:561][802]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.16-00.27.29:561][802]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-00.27.29:561][802]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.27.29:562][802]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.12.16-00.27.29:564][802]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.16-00.27.29:568][802]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.27.29:596][802]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.16-00.27.29:597][802]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 4
+[2026.12.16-00.27.29:597][802]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=4, StreamState=4
+[2026.12.16-00.27.29:603][802]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.16-00.27.29:609][802]LogUObjectHash: Compacting FUObjectHashTables data took   0.62ms
+[2026.12.16-00.27.29:660][803]LogPlayLevel: Display: Destroying online subsystem :Context_20
+[2026.12.16-00.27.33:535][208]Cmd: EDIT COPY
+[2026.12.16-00.27.33:986][230]Cmd: EDIT PASTE
+[2026.12.16-00.27.39:672][886]Cmd: EDIT PASTE
+[2026.12.16-00.27.46:601][688]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.16-00.27.46:606][688]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.16-00.27.46:606][688]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.12.16-00.27.46:607][688]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 540 us (total: 9.446 ms)
+[2026.12.16-00.27.46:607][688]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.16-00.27.46:607][688]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.16-00.27.46:607][688]LogPlayLevel: Display: Creating online subsystem for client :Context_21
+[2026.12.16-00.27.46:609][688]LogOnline: OSS: Created online subsystem instance for: :Context_21
+[2026.12.16-00.27.46:623][689]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.16-00.27.46:625][689]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.16-00.27.46:625][689]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 341 us (total: 2.192 ms)
+[2026.12.16-00.27.46:625][689]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002769s)
+[2026.12.16-00.27.46:625][689]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.002816s)
+[2026.12.16-00.27.46:644][689]LogUObjectHash: Compacting FUObjectHashTables data took   0.45ms
+[2026.12.16-00.27.46:646][689]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.12.16-00.27.46:648][689]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.16-00.27.46:648][689]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.16-00.27.46:648][689]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.16-00.27.46:648][689]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.16-00.27.46:649][689]LogWorldPartition: Display: WorldPartition initialize took 629 us (total: 439.242 ms)
+[2026.12.16-00.27.46:649][689]LogPlayLevel: PIE: World Init took: (0.002348s)
+[2026.12.16-00.27.46:649][689]LogAudio: Display: Creating Audio Device:                 Id: 5, Scope: Unique, Realtime: True
+[2026.12.16-00.27.46:649][689]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.16-00.27.46:649][689]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.16-00.27.46:649][689]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.16-00.27.46:649][689]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.16-00.27.46:649][689]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.16-00.27.46:649][689]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.16-00.27.46:649][689]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.16-00.27.46:649][689]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.16-00.27.46:649][689]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.16-00.27.46:649][689]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.16-00.27.46:649][689]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.16-00.27.46:649][689]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.16-00.27.46:649][689]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.16-00.27.46:655][689]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Speakers (6- USB Audio Device)'
+[2026.12.16-00.27.46:656][689]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone (6- USB Audio Device)'
+[2026.12.16-00.27.46:657][689]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Speakers (6- USB Audio Device)'
+[2026.12.16-00.27.46:658][689]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone (6- USB Audio Device)'
+[2026.12.16-00.27.46:659][689]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (6- USB Audio Device)'
+[2026.12.16-00.27.46:660][689]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone (6- USB Audio Device)'
+[2026.12.16-00.27.46:664][689]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.16-00.27.46:664][689]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.16-00.27.46:664][689]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.16-00.27.46:665][689]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.16-00.27.46:667][689]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.16-00.27.46:667][689]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.16-00.27.46:667][689]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.16-00.27.46:667][689]LogAudioMixer: Display: Using Audio Hardware Device Speakers (6- USB Audio Device)
+[2026.12.16-00.27.46:667][689]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.16-00.27.46:667][689]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.16-00.27.46:667][689]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.16-00.27.46:667][689]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=5
+[2026.12.16-00.27.46:669][689]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=5
+[2026.12.16-00.27.46:671][689]LogInit: FAudioDevice initialized with ID 5.
+[2026.12.16-00.27.46:671][689]LogAudio: Display: Audio Device (ID: 5) registered with world 'Lvl_FirstPerson'.
+[2026.12.16-00.27.46:671][689]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 5
+[2026.12.16-00.27.46:671][689]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.16-00.27.46:676][689]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.16-00.27.46:677][689]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 0) at 2026.12.16-00.27.46
+[2026.12.16-00.27.46:677][689]LogWorld: Bringing up level for play took: 0.000936
+[2026.12.16-00.27.46:678][689]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.16-00.27.46:681][689]PIE: Server logged in
+[2026.12.16-00.27.46:683][689]PIE: Play in editor total start time 0.077 seconds.
+[2026.12.16-00.27.46:759][690]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.16-00.27.54:900][655]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.16-00.27.54:900][655]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.16-00.27.54:900][655]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-00.27.54:901][655]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.27.54:901][655]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.12.16-00.27.54:903][655]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.16-00.27.54:905][655]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.27.54:928][655]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.16-00.27.54:929][655]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 5
+[2026.12.16-00.27.54:929][655]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=5, StreamState=4
+[2026.12.16-00.27.54:934][655]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.16-00.27.54:938][655]LogUObjectHash: Compacting FUObjectHashTables data took   0.59ms
+[2026.12.16-00.27.54:986][656]LogPlayLevel: Display: Destroying online subsystem :Context_21
+[2026.12.16-00.28.05:673][898]LogShaderCompilers: Display: ================================================
+[2026.12.16-00.28.05:673][898]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.16-00.28.05:673][898]LogShaderCompilers: Display: Total job queries 1,473, among them cache hits 345 (23.42%), DDC hits 314 (21.32%), Duplicates 111 (7.54%)
+[2026.12.16-00.28.05:673][898]LogShaderCompilers: Display: Tracking 433 distinct input hashes that result in 264 distinct outputs (60.97%)
+[2026.12.16-00.28.05:673][898]LogShaderCompilers: Display: RAM used: 3.59 MiB of 819.20 MiB budget. Usage: 0.44%
+[2026.12.16-00.28.05:673][898]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.16-00.28.05:673][898]LogShaderCompilers: Display: Shaders Compiled: 942
+[2026.12.16-00.28.05:673][898]LogShaderCompilers: Display: Jobs assigned 942, completed 942 (100%)
+[2026.12.16-00.28.05:673][898]LogShaderCompilers: Display: Average time worker was idle: 15.81 s
+[2026.12.16-00.28.05:673][898]LogShaderCompilers: Display: Time job spent in pending queue: average 0.06 s, longest 0.26 s
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: Job execution time: average 0.33 s, max 1.38 s
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: Job life time (pending + execution): average 0.39 s, max 1.48
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: Shader code size: total 7.556 MiB, numShaders 942, average 8.214 KiB, min 3.527 KiB, max 26.398 KiB
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 92.82 s
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: Jobs were issued in 942 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: Average processing rate: 10.15 jobs/sec
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: Total thread time: 213.168 s
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: Total thread preprocess time: 28.552 s
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: Percentage time preprocessing: 13.39%
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: Effective parallelization: 2.30 (times faster than compiling all shaders on one thread). Compare with number of workers: 10 - 0.229645
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    5 times, average 0.65 sec, max 0.84 sec, min 0.54 sec)
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled   11 times, average 0.61 sec, max 1.02 sec, min 0.44 sec)
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    5 times, average 0.60 sec, max 0.77 sec, min 0.48 sec)
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled    8 times, average 0.51 sec, max 0.64 sec, min 0.39 sec)
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled  137 times, average 0.50 sec, max 1.03 sec, min 0.36 sec)
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 31.85% of total time (compiled  137 times, average 0.50 sec, max 1.03 sec, min 0.36 sec)
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 23.61% of total time (compiled  269 times, average 0.19 sec, max 0.39 sec, min 0.12 sec)
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 16.91% of total time (compiled  243 times, average 0.15 sec, max 0.22 sec, min 0.11 sec)
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display:                                                 FLumenCardPS - 10.68% of total time (compiled  133 times, average 0.17 sec, max 0.62 sec, min 0.10 sec)
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display:                                                 FLumenCardVS - 8.85% of total time (compiled  129 times, average 0.15 sec, max 0.22 sec, min 0.11 sec)
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: === Material stats ===
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: Materials Translated:    672
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: Material Total Translate Time: 1.13 s
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: Material Translation Only: 0.15 s (13%)
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: Material Cache Hits: 9 (1%)
+[2026.12.16-00.28.05:674][898]LogShaderCompilers: Display: ================================================
+[2026.12.16-00.28.12:927][ 63]LogStreaming: Display: FlushAsyncLoading(556): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.16-00.28.12:977][ 63]LogInterchangeEngine: Display: Interchange start importing source [D:/Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/3D Modelled Assets/Copper Pot.fbx]
+[2026.12.16-00.28.13:022][ 63]LogInterchangeImport: Translation (FBXSDK) of Copper Pot.fbx in [0 min 0.015 s]
+[2026.12.16-00.28.14:682][ 63]LogSlate: Window 'Import Content' being destroyed
+[2026.12.16-00.28.14:702][ 63]LogInterchangeEngine: [Pending] Importing
+[2026.12.16-00.28.14:846][ 64]LogStreaming: Display: FlushAsyncLoading(557): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.16-00.28.15:028][ 67]LogInterchangeImport: Imported (FBXSDK) of Copper Pot.fbx in [0 min 2.021 s]
+[2026.12.16-00.28.15:028][ 67]LogInterchangeImport: MeshPayload (FBXSDK) of Copper Pot.fbx, [1 716 360], in [0 min 0.005 s]
+[2026.12.16-00.28.15:034][ 67]LogInterchangeEngine: Display: Interchange import completed [D:/Uni/Level-Design-...n/3D Modelled Assets/Copper Pot.fbx]
+[2026.12.16-00.28.15:038][ 67]LogInterchangeEngine: Warning: [D:/Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/3D Modelled Assets/Copper Pot.fbx : 'Copper_Pot', StaticMesh] No smoothing group information was found for this mesh 'Mesh' in the FBX file. Please make sure to enable the 'Export Smoothing Groups' option in the FBX Exporter before exporting the file.
+[2026.12.16-00.28.15:038][ 67]LogInterchangeEngine: Display: Import Done in 0.344742 seconds.
+[2026.12.16-00.28.15:038][ 67]LogInterchangeEngine: [Pending] Importing - Operation Completed.
+[2026.12.16-00.28.15:038][ 67]LogInterchangeEngine: [Success] Import Done
+[2026.12.16-00.28.16:523][156]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Textures/CopperPot/Copper_Pot.Copper_Pot
+[2026.12.16-00.28.16:523][156]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Textures/CopperPot/Copper_Pot.Copper_Pot
+[2026.12.16-00.28.16:523][156]LogActorFactory: Actor Factory spawned StaticMesh /Game/LevelPrototyping/Textures/CopperPot/Copper_Pot.Copper_Pot as actor: StaticMeshActor /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.StaticMeshActor_3
+[2026.12.16-00.28.18:524][363]LogUObjectHash: Compacting FUObjectHashTables data took   0.58ms
+[2026.12.16-00.28.18:526][363]LogEditorActor: Deleted 0 Actors (0.026 secs)
+[2026.12.16-00.28.18:531][363]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Textures/CopperPot/Copper_Pot.Copper_Pot
+[2026.12.16-00.28.18:531][363]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Textures/CopperPot/Copper_Pot.Copper_Pot
+[2026.12.16-00.28.18:533][363]LogActorFactory: Actor Factory spawned StaticMesh /Game/LevelPrototyping/Textures/CopperPot/Copper_Pot.Copper_Pot as actor: StaticMeshActor /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.StaticMeshActor_UAID_10FFE003F33AB21E03_1476486843
+[2026.12.16-00.29.12:187][487]LogMaterial: Display: Material /Game/LevelPrototyping/Textures/CopperPot/M_Copper.M_Copper needed to set usage flag Nanite
+[2026.12.16-00.29.16:784][ 16]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2060.484863
+[2026.12.16-00.29.16:950][ 26]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-00.29.16:950][ 26]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2060.625977, Update Interval: 309.646301
+[2026.12.16-00.29.18:373][164]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-00.29.18:452][164]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/8/5H/JPDMIRLAW6WFVHVK7HAUT9
+[2026.12.16-00.29.18:459][164]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/8/5H/JPDMIRLAW6WFVHVK7HAUT9
+[2026.12.16-00.29.18:459][164]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/JPDMIRLAW6WFVHVK7HAUT96DAC4C4C47B54168233203AC3EFB2BC8.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/8/5H/JPDMIRLAW6WFVHVK7HAUT9.uasset'
+[2026.12.16-00.29.18:460][164]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/JO/UKSSZ8TSMTVZX1Y4T3D6IX
+[2026.12.16-00.29.18:466][164]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/JO/UKSSZ8TSMTVZX1Y4T3D6IX
+[2026.12.16-00.29.18:466][164]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/UKSSZ8TSMTVZX1Y4T3D6IXC9980B6046F42C2519DD0CB8E891BCA2.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/JO/UKSSZ8TSMTVZX1Y4T3D6IX.uasset'
+[2026.12.16-00.29.18:466][164]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/28/E9B4XY8PRSHLG0THKKGNZT
+[2026.12.16-00.29.18:477][164]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/28/E9B4XY8PRSHLG0THKKGNZT
+[2026.12.16-00.29.18:477][164]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/E9B4XY8PRSHLG0THKKGNZTB0BABDCC476FE24F9254ED91E3F8D504.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/28/E9B4XY8PRSHLG0THKKGNZT.uasset'
+[2026.12.16-00.29.18:478][164]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/HB/8OS18UQW4JMCMKQ91F2DQ3
+[2026.12.16-00.29.18:483][164]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/HB/8OS18UQW4JMCMKQ91F2DQ3
+[2026.12.16-00.29.18:483][164]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/8OS18UQW4JMCMKQ91F2DQ3AB4C0847455B0CB848A6B58BA53714E4.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/HB/8OS18UQW4JMCMKQ91F2DQ3.uasset'
+[2026.12.16-00.29.18:492][164]LogFileHelpers: InternalPromptForCheckoutAndSave took 119.414 ms (total: 3.73 sec)
+[2026.12.16-00.29.18:585][164]LogContentValidation: Enabled validators:
+[2026.12.16-00.29.18:585][164]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-00.29.18:585][164]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.16-00.29.18:585][164]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-00.29.18:585][164]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-00.29.18:585][164]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-00.29.18:585][164]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-00.29.18:585][164]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-00.29.18:585][164]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.16-00.29.18:585][164]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.16-00.29.18:585][164]LogContentValidation: Display: Starting to validate 1 assets (4 associated objects such as actors)
+[2026.12.16-00.29.18:585][164]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.16-00.29.18:585][164]AssetCheck: /Game/FirstPerson/Lvl_FirstPerson Validating asset
+[2026.12.16-00.29.18:585][164]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.16-00.29.18:585][164]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.16-00.29.18:585][164]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.16-00.29.18:585][164]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.16-00.29.18:585][164]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.16-00.29.18:585][164]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.16-00.29.18:585][164]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.16-00.29.18:586][164]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.16-00.29.18:586][164]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.16-00.29.18:586][164]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.16-00.29.18:646][164]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/SourceControl/UncontrolledChangelists.json
