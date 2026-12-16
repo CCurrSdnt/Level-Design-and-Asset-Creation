@@ -5134,3 +5134,226 @@ FPackageName: Skipped package /Game/LevelPrototyping/Textures/mesh_Default_Occlu
 [2026.12.16-00.37.23:113][774]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/LevelPrototyping/Textures/Fireplace/Fireplace_Auto3
 [2026.12.16-00.37.23:113][774]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Fireplace_Auto38F95F5454FE28ACF9254A2B04AF68461.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Autosaves/Game/LevelPrototyping/Textures/Fireplace/Fireplace_Auto3.uasset'
 [2026.12.16-00.37.23:114][774]LogFileHelpers: Auto-saving content packages took 0.612
+[2026.12.16-00.39.27:640][246]LogStreaming: Display: FlushAsyncLoading(566): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.16-00.39.27:980][246]LogAsyncCompilation: Display: BEWARE: AssetCompile memory estimate is greater than available, but we're running it [SkinnedAsset] anyway! RequiredMemory = 0.000 MiB + 4608.000 MiB, MemoryLimit = 2503.632812 MiB 
+[2026.12.16-00.39.27:980][246]LogAsyncCompilation: Display: BEWARE: AssetCompile memory estimate is greater than available, but we're running it [SkinnedAsset] anyway! RequiredMemory = 0.000 MiB + 4608.000 MiB, MemoryLimit = 2503.636719 MiB 
+[2026.12.16-00.39.30:732][503]LogSlate: Window 'Open Asset' being destroyed
+[2026.12.16-00.39.30:744][503]LogSlate: Window 'Open Asset' being destroyed
+[2026.12.16-00.39.35:098][980]LogUObjectHash: Compacting FUObjectHashTables data took   0.55ms
+[2026.12.16-00.39.35:106][980]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-00.39.35:181][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Barrel/mesh_Default_BaseColor
+[2026.12.16-00.39.35:182][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Barrel/mesh_Default_BaseColor] ([1] browsable assets)...
+[2026.12.16-00.39.35:182][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Barrel/mesh_Default_BaseColor]
+[2026.12.16-00.39.35:218][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Barrel/mesh_Default_BaseColor
+[2026.12.16-00.39.35:218][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_BaseColorE1469A404DBCB188CF87F099F6928C3B.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Barrel/mesh_Default_BaseColor.uasset'
+[2026.12.16-00.39.35:219][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Barrel/mesh_Default_Normal
+[2026.12.16-00.39.35:219][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Barrel/mesh_Default_Normal] ([1] browsable assets)...
+[2026.12.16-00.39.35:219][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Barrel/mesh_Default_Normal]
+[2026.12.16-00.39.35:246][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Barrel/mesh_Default_Normal
+[2026.12.16-00.39.35:246][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_NormalA0E697EE40CA9FA632D58982325AB546.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Barrel/mesh_Default_Normal.uasset'
+[2026.12.16-00.39.35:248][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_BaseColor
+[2026.12.16-00.39.35:248][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_BaseColor] ([1] browsable assets)...
+[2026.12.16-00.39.35:248][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_BaseColor]
+[2026.12.16-00.39.35:325][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_BaseColor
+[2026.12.16-00.39.35:325][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Castle_Wall_realistic_BaseColor34EE6016461986AAC493DB80A64B2933.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_BaseColor.uasset'
+[2026.12.16-00.39.35:326][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Displacement
+[2026.12.16-00.39.35:326][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Displacement] ([1] browsable assets)...
+[2026.12.16-00.39.35:326][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Displacement]
+[2026.12.16-00.39.35:349][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Displacement
+[2026.12.16-00.39.35:349][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Castle_Wall_realistic_DisplacemeE03FE4484CDC8563C2B80DA8F0139D96.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Displacement.uasset'
+[2026.12.16-00.39.35:350][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Metallic
+[2026.12.16-00.39.35:350][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Metallic] ([1] browsable assets)...
+[2026.12.16-00.39.35:350][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Metallic]
+[2026.12.16-00.39.35:360][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Metallic
+[2026.12.16-00.39.35:360][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Castle_Wall_realistic_Metallic5A3AB351404BC0928201229D790F1F25.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Metallic.uasset'
+[2026.12.16-00.39.35:361][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Normal
+[2026.12.16-00.39.35:361][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Normal] ([1] browsable assets)...
+[2026.12.16-00.39.35:361][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Normal]
+[2026.12.16-00.39.35:403][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Normal
+[2026.12.16-00.39.35:403][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Castle_Wall_realistic_Normal24AEA60D4938BDEAD1682C9CE0AFEF70.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Normal.uasset'
+[2026.12.16-00.39.35:404][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Roughness
+[2026.12.16-00.39.35:404][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Roughness] ([1] browsable assets)...
+[2026.12.16-00.39.35:404][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Roughness]
+[2026.12.16-00.39.35:423][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Roughness
+[2026.12.16-00.39.35:423][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Castle_Wall_realistic_Roughness86F033C14CAD3BB4F94C16B892004C72.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Roughness.uasset'
+[2026.12.16-00.39.35:424][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/CopperPot/mesh_Default_Normal
+[2026.12.16-00.39.35:424][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/CopperPot/mesh_Default_Normal] ([1] browsable assets)...
+[2026.12.16-00.39.35:424][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/CopperPot/mesh_Default_Normal]
+[2026.12.16-00.39.35:457][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/CopperPot/mesh_Default_Normal
+[2026.12.16-00.39.35:458][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_Normal86DEBE654960AAB560EFA497CDBE6E4C.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/CopperPot/mesh_Default_Normal.uasset'
+[2026.12.16-00.39.35:459][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/CopperPot/mesh_Default_OcclusionRoughnessMetallic
+[2026.12.16-00.39.35:459][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/CopperPot/mesh_Default_OcclusionRoughnessMetallic] ([1] browsable assets)...
+[2026.12.16-00.39.35:459][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/CopperPot/mesh_Default_OcclusionRoughnessMetallic]
+[2026.12.16-00.39.35:491][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/CopperPot/mesh_Default_OcclusionRoughnessMetallic
+[2026.12.16-00.39.35:491][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_OcclusionRoughnessMC4BDD48C4CEE6A79D06F0387A4D6A983.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/CopperPot/mesh_Default_OcclusionRoughnessMetallic.uasset'
+[2026.12.16-00.39.35:492][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Knife/mesh_Default_BaseColor
+[2026.12.16-00.39.35:492][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Knife/mesh_Default_BaseColor] ([1] browsable assets)...
+[2026.12.16-00.39.35:492][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Knife/mesh_Default_BaseColor]
+[2026.12.16-00.39.35:525][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Knife/mesh_Default_BaseColor
+[2026.12.16-00.39.35:525][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_BaseColorAB43A0BB4458348265417C883B1DFECD.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Knife/mesh_Default_BaseColor.uasset'
+[2026.12.16-00.39.35:526][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Knife/mesh_Default_Normal
+[2026.12.16-00.39.35:526][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Knife/mesh_Default_Normal] ([1] browsable assets)...
+[2026.12.16-00.39.35:526][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Knife/mesh_Default_Normal]
+[2026.12.16-00.39.35:557][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Knife/mesh_Default_Normal
+[2026.12.16-00.39.35:557][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_Normal23EB232144A6BAB64AB46288925436F6.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Knife/mesh_Default_Normal.uasset'
+[2026.12.16-00.39.35:557][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Planks/Wooden_planks_BaseColor
+[2026.12.16-00.39.35:558][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Planks/Wooden_planks_BaseColor] ([1] browsable assets)...
+[2026.12.16-00.39.35:558][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Planks/Wooden_planks_BaseColor]
+[2026.12.16-00.39.35:604][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Planks/Wooden_planks_BaseColor
+[2026.12.16-00.39.35:604][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Wooden_planks_BaseColorB36FDA4A4BFB70FEBECFDB87B7D82FFE.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Planks/Wooden_planks_BaseColor.uasset'
+[2026.12.16-00.39.35:605][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Planks/Wooden_planks_Normal
+[2026.12.16-00.39.35:605][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Planks/Wooden_planks_Normal] ([1] browsable assets)...
+[2026.12.16-00.39.35:605][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Planks/Wooden_planks_Normal]
+[2026.12.16-00.39.35:648][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Planks/Wooden_planks_Normal
+[2026.12.16-00.39.35:648][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Wooden_planks_Normal9529754C470288646677E3AED9EBF67B.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Planks/Wooden_planks_Normal.uasset'
+[2026.12.16-00.39.35:649][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Planks/Wooden_planks_Roughness
+[2026.12.16-00.39.35:649][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Planks/Wooden_planks_Roughness] ([1] browsable assets)...
+[2026.12.16-00.39.35:649][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Planks/Wooden_planks_Roughness]
+[2026.12.16-00.39.35:664][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Planks/Wooden_planks_Roughness
+[2026.12.16-00.39.35:664][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Wooden_planks_RoughnessF388EB0E47737ADCF47BC080947CA858.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Planks/Wooden_planks_Roughness.uasset'
+[2026.12.16-00.39.35:664][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Shelf/mesh_Default_BaseColor
+[2026.12.16-00.39.35:664][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Shelf/mesh_Default_BaseColor] ([1] browsable assets)...
+[2026.12.16-00.39.35:665][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Shelf/mesh_Default_BaseColor]
+[2026.12.16-00.39.35:716][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Shelf/mesh_Default_BaseColor
+[2026.12.16-00.39.35:716][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_BaseColorD6410BDC40511733FD186BBDBB603D34.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Shelf/mesh_Default_BaseColor.uasset'
+[2026.12.16-00.39.35:717][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Shelf/mesh_Default_Normal
+[2026.12.16-00.39.35:717][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Shelf/mesh_Default_Normal] ([1] browsable assets)...
+[2026.12.16-00.39.35:717][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Shelf/mesh_Default_Normal]
+[2026.12.16-00.39.35:748][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Shelf/mesh_Default_Normal
+[2026.12.16-00.39.35:748][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_Normal460C82644E024A1D34DF3F88DE09C2B3.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Shelf/mesh_Default_Normal.uasset'
+[2026.12.16-00.39.35:749][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Spoon/mesh_Default_BaseColor
+[2026.12.16-00.39.35:749][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Spoon/mesh_Default_BaseColor] ([1] browsable assets)...
+[2026.12.16-00.39.35:749][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Spoon/mesh_Default_BaseColor]
+[2026.12.16-00.39.35:778][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Spoon/mesh_Default_BaseColor
+[2026.12.16-00.39.35:778][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_BaseColor526ECCF74260FC6284EC909AE4FF5E6D.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Spoon/mesh_Default_BaseColor.uasset'
+[2026.12.16-00.39.35:779][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Spoon/mesh_Default_Normal
+[2026.12.16-00.39.35:779][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Spoon/mesh_Default_Normal] ([1] browsable assets)...
+[2026.12.16-00.39.35:779][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Spoon/mesh_Default_Normal]
+[2026.12.16-00.39.35:805][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Spoon/mesh_Default_Normal
+[2026.12.16-00.39.35:805][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_Normal231BFF304D9062D52A1E41A557E17B00.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Spoon/mesh_Default_Normal.uasset'
+[2026.12.16-00.39.35:805][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Table/mesh_Default_Normal
+[2026.12.16-00.39.35:806][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Table/mesh_Default_Normal] ([1] browsable assets)...
+[2026.12.16-00.39.35:806][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Table/mesh_Default_Normal]
+[2026.12.16-00.39.35:837][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Table/mesh_Default_Normal
+[2026.12.16-00.39.35:837][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_Normal7B3ECD4E4A54DA29FD1468A2D944DCC1.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Table/mesh_Default_Normal.uasset'
+[2026.12.16-00.39.35:838][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Knife/M_Knife
+[2026.12.16-00.39.35:838][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Knife/M_Knife] ([1] browsable assets)...
+[2026.12.16-00.39.35:838][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Knife/M_Knife]
+[2026.12.16-00.39.35:843][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Knife/M_Knife
+[2026.12.16-00.39.35:843][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/M_Knife034FF28C498EFBBCAA4B3AAF4D66346A.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Knife/M_Knife.uasset'
+[2026.12.16-00.39.35:844][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Shelf/M_Shelf
+[2026.12.16-00.39.35:844][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Shelf/M_Shelf] ([1] browsable assets)...
+[2026.12.16-00.39.35:844][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Shelf/M_Shelf]
+[2026.12.16-00.39.35:848][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Shelf/M_Shelf
+[2026.12.16-00.39.35:848][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/M_Shelf465440E1480E9348DA49D1B4B584485E.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Shelf/M_Shelf.uasset'
+[2026.12.16-00.39.35:849][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Barrel/M_Barrel
+[2026.12.16-00.39.35:849][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Barrel/M_Barrel] ([1] browsable assets)...
+[2026.12.16-00.39.35:849][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Barrel/M_Barrel]
+[2026.12.16-00.39.35:853][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Barrel/M_Barrel
+[2026.12.16-00.39.35:854][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/M_BarrelD35551AA4CA2E6AA60C9B594EA77D889.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Barrel/M_Barrel.uasset'
+[2026.12.16-00.39.35:854][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/CopperPot/M_Copper
+[2026.12.16-00.39.35:854][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/CopperPot/M_Copper] ([1] browsable assets)...
+[2026.12.16-00.39.35:854][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/CopperPot/M_Copper]
+[2026.12.16-00.39.35:858][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/CopperPot/M_Copper
+[2026.12.16-00.39.35:859][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/M_Copper461F59E74071D890BB30FAB15C069DD3.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/CopperPot/M_Copper.uasset'
+[2026.12.16-00.39.35:859][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Spoon/M_Spoon
+[2026.12.16-00.39.35:859][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Spoon/M_Spoon] ([1] browsable assets)...
+[2026.12.16-00.39.35:859][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Spoon/M_Spoon]
+[2026.12.16-00.39.35:864][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Spoon/M_Spoon
+[2026.12.16-00.39.35:865][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/M_SpoonCFAFBFBF413FB8804A510090DBCE0517.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Spoon/M_Spoon.uasset'
+[2026.12.16-00.39.35:865][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Table/M_Table
+[2026.12.16-00.39.35:865][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Table/M_Table] ([1] browsable assets)...
+[2026.12.16-00.39.35:865][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Table/M_Table]
+[2026.12.16-00.39.35:870][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Table/M_Table
+[2026.12.16-00.39.35:871][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/M_Table919178F14A6AAEFA791867A304A253F3.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Table/M_Table.uasset'
+[2026.12.16-00.39.35:871][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Table/Table
+[2026.12.16-00.39.35:871][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Table/Table] ([1] browsable assets)...
+[2026.12.16-00.39.35:871][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Table/Table]
+[2026.12.16-00.39.35:876][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Table/Table
+[2026.12.16-00.39.35:877][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/TableD4EA09E547361A45397D7EB6A259B820.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Table/Table.uasset'
+[2026.12.16-00.39.35:877][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Barrel/Single_Barrel
+[2026.12.16-00.39.35:878][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Barrel/Single_Barrel] ([1] browsable assets)...
+[2026.12.16-00.39.35:878][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Barrel/Single_Barrel]
+[2026.12.16-00.39.35:884][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Barrel/Single_Barrel
+[2026.12.16-00.39.35:884][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Single_Barrel8892948B4982FB1261A85CB349644644.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Barrel/Single_Barrel.uasset'
+[2026.12.16-00.39.35:884][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/CopperPot/Copper_Pot
+[2026.12.16-00.39.35:885][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/CopperPot/Copper_Pot] ([1] browsable assets)...
+[2026.12.16-00.39.35:885][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/CopperPot/Copper_Pot]
+[2026.12.16-00.39.35:891][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/CopperPot/Copper_Pot
+[2026.12.16-00.39.35:891][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Copper_Pot917C1DAD4F1F845683070B848705EB0E.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/CopperPot/Copper_Pot.uasset'
+[2026.12.16-00.39.35:891][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Knife/Knife
+[2026.12.16-00.39.35:891][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Knife/Knife] ([1] browsable assets)...
+[2026.12.16-00.39.35:891][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Knife/Knife]
+[2026.12.16-00.39.35:898][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Knife/Knife
+[2026.12.16-00.39.35:898][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Knife353D8BE74C0AB2D05E08CEAA1B5A0C7D.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Knife/Knife.uasset'
+[2026.12.16-00.39.35:898][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Shelf/Shelf
+[2026.12.16-00.39.35:899][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Shelf/Shelf] ([1] browsable assets)...
+[2026.12.16-00.39.35:899][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Shelf/Shelf]
+[2026.12.16-00.39.35:903][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Shelf/Shelf
+[2026.12.16-00.39.35:903][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Shelf82E6947249B5AC46D1BBB6A6736075E5.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Shelf/Shelf.uasset'
+[2026.12.16-00.39.35:904][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Spoon/Spoon
+[2026.12.16-00.39.35:904][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Spoon/Spoon] ([1] browsable assets)...
+[2026.12.16-00.39.35:904][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Spoon/Spoon]
+[2026.12.16-00.39.35:910][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Spoon/Spoon
+[2026.12.16-00.39.35:910][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/SpoonC9800A304D33673DCDBB0C8F7C281B5F.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Spoon/Spoon.uasset'
+[2026.12.16-00.39.35:911][980]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Fireplace/Fireplace
+[2026.12.16-00.39.35:911][980]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Fireplace/Fireplace] ([1] browsable assets)...
+[2026.12.16-00.39.35:911][980]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Fireplace/Fireplace]
+[2026.12.16-00.39.35:916][980]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Fireplace/Fireplace
+[2026.12.16-00.39.35:916][980]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Fireplace3D0160A444B1D25BC9B13794A5FD0707.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Fireplace/Fireplace.uasset'
+[2026.12.16-00.39.35:923][980]LogFileHelpers: InternalPromptForCheckoutAndSave took 817.395 ms (total: 4.68 sec)
+[2026.12.16-00.39.36:436][980]LogContentValidation: Enabled validators:
+[2026.12.16-00.39.36:436][980]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-00.39.36:436][980]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.16-00.39.36:436][980]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-00.39.36:436][980]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-00.39.36:436][980]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-00.39.36:436][980]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-00.39.36:436][980]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-00.39.36:436][980]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.16-00.39.36:436][980]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.16-00.39.36:436][980]LogContentValidation: Display: Starting to validate 32 assets (0 associated objects such as actors)
+[2026.12.16-00.39.36:436][980]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.16-00.39.36:436][980]AssetCheck: /Game/LevelPrototyping/Textures/Barrel/mesh_Default_BaseColor Validating asset
+[2026.12.16-00.39.36:436][980]AssetCheck: /Game/LevelPrototyping/Textures/Barrel/mesh_Default_Normal Validating asset
+[2026.12.16-00.39.36:436][980]AssetCheck: /Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_BaseColor Validating asset
+[2026.12.16-00.39.36:436][980]AssetCheck: /Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Displacement Validating asset
+[2026.12.16-00.39.36:436][980]AssetCheck: /Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Metallic Validating asset
+[2026.12.16-00.39.36:436][980]AssetCheck: /Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Normal Validating asset
+[2026.12.16-00.39.36:436][980]AssetCheck: /Game/LevelPrototyping/Textures/Castle_Walls/Castle_Wall_realistic_Roughness Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/CopperPot/mesh_Default_Normal Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/CopperPot/mesh_Default_OcclusionRoughnessMetallic Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/Knife/mesh_Default_BaseColor Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/Knife/mesh_Default_Normal Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/Planks/Wooden_planks_BaseColor Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/Planks/Wooden_planks_Normal Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/Planks/Wooden_planks_Roughness Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/Shelf/mesh_Default_BaseColor Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/Shelf/mesh_Default_Normal Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/Spoon/mesh_Default_BaseColor Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/Spoon/mesh_Default_Normal Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/Table/mesh_Default_Normal Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/Knife/M_Knife Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/Shelf/M_Shelf Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/Barrel/M_Barrel Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/CopperPot/M_Copper Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/Spoon/M_Spoon Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/Table/M_Table Validating asset
+[2026.12.16-00.39.36:437][980]AssetCheck: /Game/LevelPrototyping/Textures/Table/Table Validating asset
+[2026.12.16-00.39.36:438][980]AssetCheck: /Game/LevelPrototyping/Textures/Barrel/Single_Barrel Validating asset
+[2026.12.16-00.39.36:438][980]AssetCheck: /Game/LevelPrototyping/Textures/CopperPot/Copper_Pot Validating asset
+[2026.12.16-00.39.36:438][980]AssetCheck: /Game/LevelPrototyping/Textures/Knife/Knife Validating asset
+[2026.12.16-00.39.36:438][980]AssetCheck: /Game/LevelPrototyping/Textures/Shelf/Shelf Validating asset
+[2026.12.16-00.39.36:438][980]AssetCheck: /Game/LevelPrototyping/Textures/Spoon/Spoon Validating asset
+[2026.12.16-00.39.36:438][980]AssetCheck: /Game/LevelPrototyping/Textures/Fireplace/Fireplace Validating asset
+[2026.12.16-00.39.36:438][980]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.16-00.39.36:438][980]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.16-00.39.36:438][980]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.16-00.39.36:438][980]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 32
+[2026.12.16-00.39.36:438][980]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.16-00.39.36:438][980]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.16-00.39.36:438][980]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.16-00.39.36:438][980]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.16-00.39.36:438][980]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.16-00.39.36:438][980]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.16-00.39.36:461][980]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/SourceControl/UncontrolledChangelists.json
