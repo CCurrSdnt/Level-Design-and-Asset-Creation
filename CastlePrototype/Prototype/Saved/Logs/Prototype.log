@@ -5357,3 +5357,59 @@ FPackageName: Skipped package /Game/LevelPrototyping/Textures/mesh_Default_Occlu
 [2026.12.16-00.39.36:438][980]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
 [2026.12.16-00.39.36:438][980]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
 [2026.12.16-00.39.36:461][980]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.16-00.40.20:605][973]LogUObjectHash: Compacting FUObjectHashTables data took   0.44ms
+[2026.12.16-00.40.22:023][123]LogUObjectHash: Compacting FUObjectHashTables data took   0.55ms
+[2026.12.16-00.40.22:051][123]LogStall: Shutdown...
+[2026.12.16-00.40.22:055][123]LogStall: Shutdown complete.
+[2026.12.16-00.40.22:102][123]LogSlate: Window 'Prototype - Unreal Editor' being destroyed
+[2026.12.16-00.40.22:582][123]Cmd: QUIT_EDITOR
+[2026.12.16-00.40.22:582][124]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2026.12.16-00.40.22:622][124]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.12.16-00.40.22:648][124]LogStaticMesh: Abandoning remaining async distance field tasks for shutdown
+[2026.12.16-00.40.22:648][124]LogStaticMesh: Abandoning remaining async card representation tasks for shutdown
+[2026.12.16-00.40.22:668][124]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-00.40.22:668][124]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.40.22:668][124]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson
+[2026.12.16-00.40.22:707][124]LogMovieScene: USequencerBakeSubsystem subsystem deinitialized.
+[2026.12.16-00.40.22:785][124]LogTedsSettings: UTedsSettingsEditorSubsystem::Deinitialize
+[2026.12.16-00.40.22:882][124]LogLevelSequenceEditor: LevelSequenceEditor subsystem deinitialized.
+[2026.12.16-00.40.22:942][124]LogWorld: UWorld::CleanupWorld for World_17, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-00.40.22:942][124]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.40.22:942][124]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-00.40.22:943][124]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.40.22:943][124]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-00.40.22:943][124]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.40.22:943][124]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-00.40.22:943][124]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.40.22:976][124]LogWorld: UWorld::CleanupWorld for World_18, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-00.40.22:976][124]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.40.22:978][124]LogWorld: UWorld::CleanupWorld for World_19, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-00.40.22:978][124]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.40.22:978][124]LogWorld: UWorld::CleanupWorld for World_20, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-00.40.22:978][124]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.40.23:065][124]LogRuntimeTelemetry: Recording EnginePreExit events
+[2026.12.16-00.40.23:080][124]LogAnalytics: Display: [UEEditor.Rocket.Release] AnalyticsET::EndSession
+[2026.12.16-00.40.23:991][124]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerWasapi)...
+[2026.12.16-00.40.23:991][124]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2026.12.16-00.40.23:991][124]LogAudio: Display: Audio Device unregistered from world 'Lvl_FirstPerson'.
+[2026.12.16-00.40.23:991][124]LogAudio: Display: Shutting down audio device while 1 references to it are still alive. For more information, compile with INSTRUMENT_AUDIODEVICE_HANDLES.
+[2026.12.16-00.40.23:992][124]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=1, StreamState=4
+[2026.12.16-00.40.24:015][124]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.16-00.40.24:022][124]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID -1
+[2026.12.16-00.40.24:022][124]LogAudio: Display: Audio Device Manager Shutdown
+[2026.12.16-00.40.24:044][124]LogWindowsTextInputMethodSystem: Activated input method: English (United Kingdom) - (Keyboard).
+[2026.12.16-00.40.24:088][124]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2026.12.16-00.40.24:093][124]LogExit: Preparing to exit.
+[2026.12.16-00.40.24:748][124]LogUObjectHash: Compacting FUObjectHashTables data took   0.50ms
+[2026.12.16-00.40.25:334][124]LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+[2026.12.16-00.40.25:334][124]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 0 total binaries, 0 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+[2026.12.16-00.40.25:337][124]LogEditorDataStorage: Deinitializing
+[2026.12.16-00.40.25:349][124]LogEditorDataStorage: De-initializing TEDS Compatibility.
+[2026.12.16-00.40.25:349][124]LogEditorDataStorage: De-initialized TEDS Compatibility.
+[2026.12.16-00.40.25:349][124]LogEditorDataStorage: De-initializing TEDS Core.
+[2026.12.16-00.40.25:349][124]LogEditorDataStorage: Resetting TEDS Core.
+[2026.12.16-00.40.25:422][124]LogEditorDataStorage: Reset TEDS Core.
+[2026.12.16-00.40.25:422][124]LogEditorDataStorage: De-initialized TEDS Core.
+[2026.12.16-00.40.26:501][124]LogDemo: Cleaned up 0 splitscreen connections, owner deletion: enabled
+[2026.12.16-00.40.27:110][124]LogExit: Editor shut down
+[2026.12.16-00.40.27:115][124]LogExit: Transaction tracking system shut down
