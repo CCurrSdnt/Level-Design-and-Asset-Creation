@@ -3408,3 +3408,509 @@ FPackageName: Skipped package /Game/LevelPrototyping/Textures/mesh_Default_Occlu
 [2026.12.16-00.18.32:125][209]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
 [2026.12.16-00.18.32:125][209]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
 [2026.12.16-00.18.32:125][209]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.16-00.18.54:897][839]LogSlate: Window 'Content Browser' being destroyed
+[2026.12.16-00.18.54:903][839]LogSlate: Window 'Content Browser' being destroyed
+[2026.12.16-00.18.58:646][232]LogContentBrowser: Deferred new asset file creation: NewMaterial
+[2026.12.16-00.18.58:655][232]LogContentBrowser: Creating deferred item: NewMaterial
+[2026.12.16-00.18.58:666][233]LogContentBrowser: Renaming the item being created (Deferred Item: NewMaterial).
+[2026.12.16-00.19.00:466][426]LogContentBrowser: Attempting asset rename: NewMaterial -> NewMaterial
+[2026.12.16-00.19.00:467][426]LogContentBrowser: End creating deferred item NewMaterial
+[2026.12.16-00.19.00:564][426]LogUObjectHash: Compacting FUObjectHashTables data took   0.55ms
+[2026.12.16-00.19.00:567][426]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/FirstPerson/Lvl_FirstPerson' took 0.067
+[2026.12.16-00.19.00:568][426]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/LevelPrototyping/Textures/CopperPot/mesh_Default_BaseColor] ([1] browsable assets)...
+[2026.12.16-00.19.00:569][426]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/LevelPrototyping/Textures/CopperPot/mesh_Default_BaseColor.mesh_Default_BaseColor]
+[2026.12.16-00.19.00:569][426]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/CopperPot/mesh_Default_BaseColor]
+[2026.12.16-00.19.00:581][426]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/LevelPrototyping/Textures/CopperPot/mesh_Default_BaseColor_Auto2
+[2026.12.16-00.19.00:581][426]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_BaseColor_Auto2B9B34A4940E39C382C74EC90A9C0105B.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/Autosaves/Game/LevelPrototyping/Textures/CopperPot/mesh_Default_BaseColor_Auto2.uasset'
+[2026.12.16-00.19.00:581][426]LogFileHelpers: Auto-saving content packages took 0.015
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: ================================================
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: Total job queries 1,184, among them cache hits 227 (19.17%), DDC hits 306 (25.84%), Duplicates 95 (8.02%)
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: Tracking 421 distinct input hashes that result in 259 distinct outputs (61.52%)
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: RAM used: 3.56 MiB of 819.20 MiB budget. Usage: 0.43%
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: Shaders Compiled: 725
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: Jobs assigned 725, completed 725 (100%)
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: Average time worker was idle: 15.31 s
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: Time job spent in pending queue: average 0.05 s, longest 0.26 s
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: Job execution time: average 0.34 s, max 1.25 s
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: Job life time (pending + execution): average 0.39 s, max 1.48
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: Shader code size: total 5.863 MiB, numShaders 725, average 8.282 KiB, min 3.527 KiB, max 26.398 KiB
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 72.03 s
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: Jobs were issued in 725 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: Average processing rate: 10.07 jobs/sec
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: Total thread time: 166.222 s
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: Total thread preprocess time: 23.225 s
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: Percentage time preprocessing: 13.97%
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: Effective parallelization: 2.31 (times faster than compiling all shaders on one thread). Compare with number of workers: 10 - 0.230766
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    4 times, average 0.61 sec, max 0.66 sec, min 0.54 sec)
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled   10 times, average 0.56 sec, max 0.77 sec, min 0.44 sec)
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    4 times, average 0.55 sec, max 0.62 sec, min 0.48 sec)
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled    8 times, average 0.51 sec, max 0.64 sec, min 0.39 sec)
+[2026.12.16-00.19.05:661][907]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled  105 times, average 0.50 sec, max 0.88 sec, min 0.36 sec)
+[2026.12.16-00.19.05:662][907]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.16-00.19.05:662][907]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 31.45% of total time (compiled  105 times, average 0.50 sec, max 0.88 sec, min 0.36 sec)
+[2026.12.16-00.19.05:662][907]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 23.37% of total time (compiled  205 times, average 0.19 sec, max 0.39 sec, min 0.12 sec)
+[2026.12.16-00.19.05:662][907]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 16.87% of total time (compiled  187 times, average 0.15 sec, max 0.22 sec, min 0.11 sec)
+[2026.12.16-00.19.05:662][907]LogShaderCompilers: Display:                                                 FLumenCardPS - 10.75% of total time (compiled  102 times, average 0.18 sec, max 0.62 sec, min 0.10 sec)
+[2026.12.16-00.19.05:662][907]LogShaderCompilers: Display:                                                 FLumenCardVS - 8.75% of total time (compiled   98 times, average 0.15 sec, max 0.22 sec, min 0.11 sec)
+[2026.12.16-00.19.05:662][907]LogShaderCompilers: Display: === Material stats ===
+[2026.12.16-00.19.05:662][907]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.16-00.19.05:662][907]LogShaderCompilers: Display: Materials Translated:    549
+[2026.12.16-00.19.05:662][907]LogShaderCompilers: Display: Material Total Translate Time: 1.10 s
+[2026.12.16-00.19.05:662][907]LogShaderCompilers: Display: Material Translation Only: 0.13 s (12%)
+[2026.12.16-00.19.05:662][907]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.16-00.19.05:662][907]LogShaderCompilers: Display: Material Cache Hits: 9 (2%)
+[2026.12.16-00.19.05:662][907]LogShaderCompilers: Display: ================================================
+[2026.12.16-00.19.08:389][226]LogContentBrowser: Attempting asset rename: mesh_Default_BaseColor -> M
+[2026.12.16-00.19.08:483][226]LogDatasmithContent: Do not use the UDatasmithStaticMeshCADImportData to store CAD data as the class is now deprecated.
+[2026.12.16-00.19.08:504][226]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-00.19.08:504][226]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/CopperPot/M
+[2026.12.16-00.19.08:504][226]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/CopperPot/M] ([1] browsable assets)...
+[2026.12.16-00.19.08:504][226]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/CopperPot/M]
+[2026.12.16-00.19.08:562][226]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/CopperPot/M
+[2026.12.16-00.19.08:562][226]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/M5CD763714F3B56E7C0AC138C49A11391.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/CopperPot/M.uasset'
+[2026.12.16-00.19.08:562][226]LogFileHelpers: InternalPromptForCheckoutAndSave took 58.529 ms (total: 2.58 sec)
+[2026.12.16-00.19.08:609][226]LogUObjectHash: Compacting FUObjectHashTables data took   0.56ms
+[2026.12.16-00.19.08:629][226]LogUObjectHash: Compacting FUObjectHashTables data took   0.42ms
+[2026.12.16-00.19.08:647][226]LogUObjectHash: Compacting FUObjectHashTables data took   0.22ms
+[2026.12.16-00.19.08:720][226]LogContentValidation: Enabled validators:
+[2026.12.16-00.19.08:720][226]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-00.19.08:720][226]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.16-00.19.08:720][226]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-00.19.08:720][226]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-00.19.08:720][226]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-00.19.08:720][226]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-00.19.08:720][226]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-00.19.08:720][226]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.16-00.19.08:720][226]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.16-00.19.08:720][226]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.16-00.19.08:720][226]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.16-00.19.08:721][226]AssetCheck: /Game/LevelPrototyping/Textures/CopperPot/M Validating asset
+[2026.12.16-00.19.08:721][226]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.16-00.19.08:721][226]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.16-00.19.08:721][226]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.16-00.19.08:721][226]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.16-00.19.08:721][226]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.16-00.19.08:721][226]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.16-00.19.08:721][226]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.16-00.19.08:721][226]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.16-00.19.08:721][226]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.16-00.19.08:721][226]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.16-00.19.08:744][226]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.16-00.19.15:867][939]LogAssetEditorSubsystem: Opening Asset editor for Material /Game/LevelPrototyping/Textures/CopperPot/NewMaterial.NewMaterial
+[2026.12.16-00.19.19:376][182]LogSlate: Window 'NewMaterial' being destroyed
+[2026.12.16-00.19.19:384][182]LogSlate: Window 'NewMaterial' being destroyed
+[2026.12.16-00.19.19:399][182]LogWorld: UWorld::CleanupWorld for World_12, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-00.19.19:399][182]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.19.19:485][186]LogUObjectHash: Compacting FUObjectHashTables data took   0.58ms
+[2026.12.16-00.19.24:724][735]LogUObjectHash: Compacting FUObjectHashTables data took   0.42ms
+[2026.12.16-00.19.26:125][735]LogSlate: Window 'Delete Assets' being destroyed
+[2026.12.16-00.19.31:809][335]LogContentBrowser: Attempting asset rename: NewMaterial -> M_Copper
+[2026.12.16-00.19.31:897][335]LogDatasmithContent: Do not use the UDatasmithStaticMeshCADImportData to store CAD data as the class is now deprecated.
+[2026.12.16-00.19.31:919][335]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-00.19.31:919][335]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/CopperPot/M_Copper
+[2026.12.16-00.19.31:919][335]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/LevelPrototyping/Textures/CopperPot/M_Copper] ([1] browsable assets)...
+[2026.12.16-00.19.31:965][335]OBJ SavePackage:     Rendered thumbnail for [Material /Game/LevelPrototyping/Textures/CopperPot/M_Copper.M_Copper]
+[2026.12.16-00.19.31:966][335]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/CopperPot/M_Copper]
+[2026.12.16-00.19.31:972][335]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/CopperPot/M_Copper
+[2026.12.16-00.19.31:972][335]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/M_CopperC647AA74422F442BB1FA69B8CCBE662D.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/CopperPot/M_Copper.uasset'
+[2026.12.16-00.19.31:973][335]LogFileHelpers: InternalPromptForCheckoutAndSave took 55.264 ms (total: 2.63 sec)
+[2026.12.16-00.19.32:033][335]LogUObjectHash: Compacting FUObjectHashTables data took   0.52ms
+[2026.12.16-00.19.32:055][335]LogUObjectHash: Compacting FUObjectHashTables data took   0.52ms
+[2026.12.16-00.19.32:073][335]LogUObjectHash: Compacting FUObjectHashTables data took   0.25ms
+[2026.12.16-00.19.32:139][335]LogContentValidation: Enabled validators:
+[2026.12.16-00.19.32:139][335]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-00.19.32:139][335]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.16-00.19.32:139][335]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-00.19.32:139][335]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-00.19.32:139][335]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-00.19.32:139][335]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-00.19.32:139][335]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-00.19.32:139][335]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.16-00.19.32:139][335]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.16-00.19.32:139][335]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.16-00.19.32:139][335]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.16-00.19.32:139][335]AssetCheck: /Game/LevelPrototyping/Textures/CopperPot/M_Copper Validating asset
+[2026.12.16-00.19.32:139][335]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.16-00.19.32:139][335]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.16-00.19.32:139][335]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.16-00.19.32:139][335]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.16-00.19.32:139][335]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.16-00.19.32:139][335]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.16-00.19.32:139][335]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.16-00.19.32:139][335]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.16-00.19.32:139][335]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.16-00.19.32:140][335]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.16-00.19.32:210][335]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.16-00.19.33:526][453]LogAssetEditorSubsystem: Opening Asset editor for Material /Game/LevelPrototyping/Textures/CopperPot/M_Copper.M_Copper
+[2026.12.16-00.19.58:000][404]LogMaterialEditor: Saving and Compiling material M_Copper
+[2026.12.16-00.19.58:091][404]LogUObjectHash: Compacting FUObjectHashTables data took   0.52ms
+[2026.12.16-00.19.58:274][404]LogUObjectHash: Compacting FUObjectHashTables data took   0.45ms
+[2026.12.16-00.19.58:285][404]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-00.19.58:340][404]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/CopperPot/M_Copper
+[2026.12.16-00.19.58:340][404]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/LevelPrototyping/Textures/CopperPot/M_Copper] ([1] browsable assets)...
+[2026.12.16-00.19.58:404][404]OBJ SavePackage:     Rendered thumbnail for [Material /Game/LevelPrototyping/Textures/CopperPot/M_Copper.M_Copper]
+[2026.12.16-00.19.58:404][404]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/CopperPot/M_Copper]
+[2026.12.16-00.19.58:411][404]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/CopperPot/M_Copper
+[2026.12.16-00.19.58:412][404]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/M_CopperC93545BD4E464D02527FB6A333665429.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/CopperPot/M_Copper.uasset'
+[2026.12.16-00.19.58:422][404]LogFileHelpers: InternalPromptForCheckoutAndSave took 136.875 ms (total: 2.77 sec)
+[2026.12.16-00.19.58:506][404]LogContentValidation: Enabled validators:
+[2026.12.16-00.19.58:506][404]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-00.19.58:506][404]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.16-00.19.58:506][404]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-00.19.58:506][404]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-00.19.58:506][404]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-00.19.58:506][404]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-00.19.58:506][404]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-00.19.58:506][404]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.16-00.19.58:506][404]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.16-00.19.58:506][404]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.16-00.19.58:506][404]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.16-00.19.58:507][404]AssetCheck: /Game/LevelPrototyping/Textures/CopperPot/M_Copper Validating asset
+[2026.12.16-00.19.58:507][404]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.16-00.19.58:507][404]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.16-00.19.58:507][404]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.16-00.19.58:507][404]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.16-00.19.58:507][404]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.16-00.19.58:507][404]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.16-00.19.58:507][404]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.16-00.19.58:507][404]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.16-00.19.58:507][404]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.16-00.19.58:507][404]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.16-00.20.00:478][569]LogSlate: Window 'M_Copper' being destroyed
+[2026.12.16-00.20.00:485][569]LogSlate: Window 'M_Copper' being destroyed
+[2026.12.16-00.20.00:502][569]LogWorld: UWorld::CleanupWorld for World_13, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-00.20.00:502][569]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.20.00:535][569]LogUObjectHash: Compacting FUObjectHashTables data took   0.65ms
+[2026.12.16-00.20.11:276][732]LogAssetEditorSubsystem: Opening Asset editor for Material /Game/LevelPrototyping/Textures/Knife/M_Knife.M_Knife
+[2026.12.16-00.20.11:279][732]LogMaterial: Warning: [AssetLog] /Engine/Transient.PreviewMaterial_3: Failed to compile Material for platform PCD3D_SM6, Default Material will be used in game.
+	(Node TextureSample) Sampler type is Color, should be Linear Color for /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic
+
+[2026.12.16-00.20.11:300][732]LogMaterial: Warning: [AssetLog] /Engine/Transient.PreviewMaterial_3: Failed to compile Material for platform PCD3D_SM6, Default Material will be used in game.
+	(Node TextureSample) Sampler type is Color, should be Linear Color for /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic
+
+[2026.12.16-00.20.11:301][732]LogMaterial: Warning: [AssetLog] /Engine/Transient.PreviewMaterial_3: Failed to compile Material for platform PCD3D_SM6, Default Material will be used in game.
+	(Node TextureSample) Sampler type is Color, should be Linear Color for /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic
+
+[2026.12.16-00.20.11:319][732]LogMaterial: Warning: [AssetLog] /Engine/Transient.PreviewMaterial_3: Failed to compile Material for platform PCD3D_SM6, Default Material will be used in game.
+	(Node TextureSample) Sampler type is Color, should be Linear Color for /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic
+
+[2026.12.16-00.20.11:462][732]LogMaterial: Warning: [AssetLog] /Engine/Transient.PreviewMaterial_3: Failed to compile Material for platform PCD3D_SM6, Default Material will be used in game.
+	(Node TextureSample) Sampler type is Color, should be Linear Color for /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic
+
+[2026.12.16-00.20.11:463][732]LogMaterial: Warning: [AssetLog] /Engine/Transient.PreviewMaterial_3: Failed to compile Material for platform PCD3D_SM6, Default Material will be used in game.
+	(Node TextureSample) Sampler type is Color, should be Linear Color for /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic
+
+[2026.12.16-00.20.11:765][732]MaterialEditorStats: Error: SM6 (Node TextureSample) Sampler type is Color, should be Linear Color for /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic
+[2026.12.16-00.20.14:371][911]LogSlate: Window 'M_Knife' being destroyed
+[2026.12.16-00.20.14:380][911]LogSlate: Window 'M_Knife' being destroyed
+[2026.12.16-00.20.14:397][911]LogWorld: UWorld::CleanupWorld for World_14, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-00.20.14:397][911]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.20.14:436][911]LogUObjectHash: Compacting FUObjectHashTables data took   0.50ms
+[2026.12.16-00.20.21:347][614]LogContentBrowser: Attempting asset rename: mesh_Default_OcclusionRoughnessMetallic -> mesh_Default_OcclusionRoughnessMetallic
+[2026.12.16-00.20.21:524][629]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/LevelPrototyping/Textures/Spoon/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic
+[2026.12.16-00.20.27:235][220]LogTexture: Display: Building texture TwoD: /Game/LevelPrototyping/Textures/Spoon/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 302.583323 MB), EncodeSpeed: Final
+[2026.12.16-00.20.28:655][368]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-00.20.28:710][368]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Spoon/mesh_Default_OcclusionRoughnessMetallic
+[2026.12.16-00.20.28:710][368]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/LevelPrototyping/Textures/Spoon/mesh_Default_OcclusionRoughnessMetallic] ([1] browsable assets)...
+[2026.12.16-00.20.28:712][368]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/LevelPrototyping/Textures/Spoon/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic]
+[2026.12.16-00.20.28:712][368]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Spoon/mesh_Default_OcclusionRoughnessMetallic]
+[2026.12.16-00.20.28:741][368]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Spoon/mesh_Default_OcclusionRoughnessMetallic
+[2026.12.16-00.20.28:742][368]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_OcclusionRoughnessMF6A5F7C54896D7C0A47B82974C3CC83B.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Spoon/mesh_Default_OcclusionRoughnessMetallic.uasset'
+[2026.12.16-00.20.28:751][368]LogFileHelpers: InternalPromptForCheckoutAndSave took 95.697 ms (total: 2.86 sec)
+[2026.12.16-00.20.28:825][368]LogContentValidation: Enabled validators:
+[2026.12.16-00.20.28:827][368]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-00.20.28:827][368]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.16-00.20.28:827][368]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-00.20.28:827][368]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-00.20.28:827][368]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-00.20.28:827][368]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-00.20.28:827][368]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-00.20.28:827][368]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.16-00.20.28:827][368]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.16-00.20.28:827][368]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.16-00.20.28:827][368]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.16-00.20.28:827][368]AssetCheck: /Game/LevelPrototyping/Textures/Spoon/mesh_Default_OcclusionRoughnessMetallic Validating asset
+[2026.12.16-00.20.28:828][368]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.16-00.20.28:828][368]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.16-00.20.28:828][368]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.16-00.20.28:828][368]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.16-00.20.28:828][368]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.16-00.20.28:828][368]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.16-00.20.28:828][368]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.16-00.20.28:828][368]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.16-00.20.28:828][368]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.16-00.20.28:828][368]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.16-00.20.28:889][368]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.16-00.20.29:846][469]LogSlate: Window 'mesh_Default_OcclusionRoughnessMetallic' being destroyed
+[2026.12.16-00.20.29:854][469]LogSlate: Window 'mesh_Default_OcclusionRoughnessMetallic' being destroyed
+[2026.12.16-00.20.38:250][338]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic
+[2026.12.16-00.20.38:342][338]LogMaterial: Warning: [AssetLog] /Engine/Transient.M_Knife: Failed to compile Material for platform PCD3D_SM6, Default Material will be used in game.
+	(Node TextureSample) Sampler type is Color, should be Linear Color for /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic
+
+[2026.12.16-00.20.38:342][338]LogMaterial: Warning: [AssetLog] D:\Uni\Level-Design-and-Asset-Creation\Level-Design-and-Asset-Creation\CastlePrototype\Prototype\Content\LevelPrototyping\Textures\Knife\M_Knife.uasset: Failed to compile Material for platform PCD3D_SM6, Default Material will be used in game.
+	(Node TextureSample) Sampler type is Color, should be Linear Color for /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic
+
+[2026.12.16-00.20.55:240][520]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-00.20.55:317][520]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic
+[2026.12.16-00.20.55:317][520]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic] ([1] browsable assets)...
+[2026.12.16-00.20.55:321][520]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic]
+[2026.12.16-00.20.55:321][520]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic]
+[2026.12.16-00.20.55:344][520]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic
+[2026.12.16-00.20.55:345][520]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_OcclusionRoughnessMBFB529C34863FECE21B1A5843C83457B.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic.uasset'
+[2026.12.16-00.20.55:352][520]LogFileHelpers: InternalPromptForCheckoutAndSave took 111.043 ms (total: 2.97 sec)
+[2026.12.16-00.20.55:490][520]LogContentValidation: Enabled validators:
+[2026.12.16-00.20.55:491][520]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-00.20.55:491][520]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.16-00.20.55:491][520]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-00.20.55:491][520]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-00.20.55:491][520]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-00.20.55:491][520]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-00.20.55:491][520]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-00.20.55:491][520]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.16-00.20.55:491][520]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.16-00.20.55:491][520]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.16-00.20.55:491][520]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.16-00.20.55:491][520]AssetCheck: /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic Validating asset
+[2026.12.16-00.20.55:491][520]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.16-00.20.55:491][520]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.16-00.20.55:491][520]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.16-00.20.55:491][520]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.16-00.20.55:491][520]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.16-00.20.55:491][520]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.16-00.20.55:491][520]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.16-00.20.55:491][520]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.16-00.20.55:491][520]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.16-00.20.55:491][520]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.16-00.20.56:159][592]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-00.20.56:220][592]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic
+[2026.12.16-00.20.56:221][592]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic] ([1] browsable assets)...
+[2026.12.16-00.20.56:221][592]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic]
+[2026.12.16-00.20.56:244][592]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic
+[2026.12.16-00.20.56:245][592]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_OcclusionRoughnessM094614D94FA30E57AB03829EE56D3AE4.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic.uasset'
+[2026.12.16-00.20.56:253][592]LogFileHelpers: InternalPromptForCheckoutAndSave took 94.182 ms (total: 3.07 sec)
+[2026.12.16-00.20.56:325][592]LogContentValidation: Enabled validators:
+[2026.12.16-00.20.56:325][592]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-00.20.56:325][592]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.16-00.20.56:325][592]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-00.20.56:325][592]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-00.20.56:325][592]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-00.20.56:325][592]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-00.20.56:325][592]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-00.20.56:325][592]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.16-00.20.56:325][592]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.16-00.20.56:325][592]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.16-00.20.56:325][592]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.16-00.20.56:325][592]AssetCheck: /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic Validating asset
+[2026.12.16-00.20.56:325][592]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.16-00.20.56:325][592]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.16-00.20.56:325][592]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.16-00.20.56:325][592]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.16-00.20.56:325][592]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.16-00.20.56:325][592]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.16-00.20.56:325][592]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.16-00.20.56:325][592]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.16-00.20.56:325][592]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.16-00.20.56:325][592]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.16-00.20.56:586][618]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-00.20.56:638][618]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic
+[2026.12.16-00.20.56:638][618]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic] ([1] browsable assets)...
+[2026.12.16-00.20.56:638][618]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic]
+[2026.12.16-00.20.56:661][618]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic
+[2026.12.16-00.20.56:661][618]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_OcclusionRoughnessM0C6B98EB4E321B0E8A6FBA93463392FF.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic.uasset'
+[2026.12.16-00.20.56:671][618]LogFileHelpers: InternalPromptForCheckoutAndSave took 86.171 ms (total: 3.16 sec)
+[2026.12.16-00.20.56:792][618]LogContentValidation: Enabled validators:
+[2026.12.16-00.20.56:792][618]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-00.20.56:792][618]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.16-00.20.56:792][618]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-00.20.56:792][618]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-00.20.56:793][618]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-00.20.56:793][618]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-00.20.56:793][618]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-00.20.56:793][618]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.16-00.20.56:793][618]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.16-00.20.56:793][618]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.16-00.20.56:793][618]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.16-00.20.56:793][618]AssetCheck: /Game/LevelPrototyping/Textures/Knife/mesh_Default_OcclusionRoughnessMetallic Validating asset
+[2026.12.16-00.20.56:793][618]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.16-00.20.56:793][618]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.16-00.20.56:793][618]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.16-00.20.56:793][618]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.16-00.20.56:793][618]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.16-00.20.56:793][618]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.16-00.20.56:793][618]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.16-00.20.56:793][618]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.16-00.20.56:793][618]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.16-00.20.56:793][618]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.16-00.20.58:171][772]LogSlate: Window 'mesh_Default_OcclusionRoughnessMetallic' being destroyed
+[2026.12.16-00.20.58:177][772]LogSlate: Window 'mesh_Default_OcclusionRoughnessMetallic' being destroyed
+[2026.12.16-00.21.04:532][410]LogContentBrowser: Deferred new asset file creation: NewMaterial
+[2026.12.16-00.21.04:543][410]LogContentBrowser: Creating deferred item: NewMaterial
+[2026.12.16-00.21.04:560][411]LogContentBrowser: Renaming the item being created (Deferred Item: NewMaterial).
+[2026.12.16-00.21.08:499][867]LogContentBrowser: Attempting asset rename: NewMaterial -> M_Spoon
+[2026.12.16-00.21.08:500][867]LogContentBrowser: End creating deferred item NewMaterial
+[2026.12.16-00.21.10:123][  9]LogAssetEditorSubsystem: Opening Asset editor for Material /Game/LevelPrototyping/Textures/Spoon/M_Spoon.M_Spoon
+[2026.12.16-00.21.33:972][853]LogMaterialEditor: Saving and Compiling material M_Spoon
+[2026.12.16-00.21.34:088][853]LogUObjectHash: Compacting FUObjectHashTables data took   0.49ms
+[2026.12.16-00.21.34:287][853]LogUObjectHash: Compacting FUObjectHashTables data took   0.65ms
+[2026.12.16-00.21.34:299][853]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-00.21.34:347][853]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Spoon/M_Spoon
+[2026.12.16-00.21.34:347][853]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/LevelPrototyping/Textures/Spoon/M_Spoon] ([1] browsable assets)...
+[2026.12.16-00.21.34:407][853]OBJ SavePackage:     Rendered thumbnail for [Material /Game/LevelPrototyping/Textures/Spoon/M_Spoon.M_Spoon]
+[2026.12.16-00.21.34:407][853]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Spoon/M_Spoon]
+[2026.12.16-00.21.34:413][853]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Spoon/M_Spoon
+[2026.12.16-00.21.34:413][853]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/M_Spoon36B56C274C27F7012918309A415A043E.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Spoon/M_Spoon.uasset'
+[2026.12.16-00.21.34:421][853]LogFileHelpers: InternalPromptForCheckoutAndSave took 121.955 ms (total: 3.28 sec)
+[2026.12.16-00.21.34:480][853]LogContentValidation: Enabled validators:
+[2026.12.16-00.21.34:480][853]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-00.21.34:480][853]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.16-00.21.34:480][853]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-00.21.34:480][853]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-00.21.34:480][853]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-00.21.34:480][853]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-00.21.34:480][853]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-00.21.34:480][853]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.16-00.21.34:480][853]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.16-00.21.34:480][853]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.16-00.21.34:480][853]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.16-00.21.34:480][853]AssetCheck: /Game/LevelPrototyping/Textures/Spoon/M_Spoon Validating asset
+[2026.12.16-00.21.34:480][853]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.16-00.21.34:480][853]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.16-00.21.34:480][853]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.16-00.21.34:480][853]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.16-00.21.34:480][853]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.16-00.21.34:480][853]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.16-00.21.34:480][853]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.16-00.21.34:480][853]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.16-00.21.34:480][853]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.16-00.21.34:480][853]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.16-00.21.34:499][853]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.16-00.21.35:979][972]LogSlate: Window 'M_Spoon' being destroyed
+[2026.12.16-00.21.35:985][972]LogSlate: Window 'M_Spoon' being destroyed
+[2026.12.16-00.21.36:002][972]LogWorld: UWorld::CleanupWorld for World_15, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-00.21.36:002][972]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.21.36:032][972]LogUObjectHash: Compacting FUObjectHashTables data took   0.54ms
+[2026.12.16-00.21.39:869][373]LogAssetEditorSubsystem: Opening Asset editor for Texture2D /Game/LevelPrototyping/Textures/Table/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic
+[2026.12.16-00.21.45:540][927]LogTexture: Display: Building texture TwoD: /Game/LevelPrototyping/Textures/Table/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic (TFO_AutoDXT, 2048x2048 x1x1x1) (Required Memory Estimate: 302.583323 MB), EncodeSpeed: Final
+[2026.12.16-00.21.46:364][  7]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-00.21.46:433][  7]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Table/mesh_Default_OcclusionRoughnessMetallic
+[2026.12.16-00.21.46:433][  7]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/LevelPrototyping/Textures/Table/mesh_Default_OcclusionRoughnessMetallic] ([1] browsable assets)...
+[2026.12.16-00.21.46:435][  7]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/LevelPrototyping/Textures/Table/mesh_Default_OcclusionRoughnessMetallic.mesh_Default_OcclusionRoughnessMetallic]
+[2026.12.16-00.21.46:435][  7]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Table/mesh_Default_OcclusionRoughnessMetallic]
+[2026.12.16-00.21.46:465][  7]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Table/mesh_Default_OcclusionRoughnessMetallic
+[2026.12.16-00.21.46:466][  7]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/mesh_Default_OcclusionRoughnessMA1A85EC64D9EB36B5F101CAE33D40119.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Table/mesh_Default_OcclusionRoughnessMetallic.uasset'
+[2026.12.16-00.21.46:474][  7]LogFileHelpers: InternalPromptForCheckoutAndSave took 109.586 ms (total: 3.39 sec)
+[2026.12.16-00.21.46:556][  7]LogContentValidation: Enabled validators:
+[2026.12.16-00.21.46:556][  7]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-00.21.46:556][  7]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.16-00.21.46:556][  7]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-00.21.46:556][  7]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-00.21.46:556][  7]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-00.21.46:556][  7]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-00.21.46:556][  7]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-00.21.46:556][  7]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.16-00.21.46:556][  7]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.16-00.21.46:556][  7]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.16-00.21.46:556][  7]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.16-00.21.46:556][  7]AssetCheck: /Game/LevelPrototyping/Textures/Table/mesh_Default_OcclusionRoughnessMetallic Validating asset
+[2026.12.16-00.21.46:556][  7]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.16-00.21.46:556][  7]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.16-00.21.46:556][  7]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.16-00.21.46:556][  7]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.16-00.21.46:556][  7]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.16-00.21.46:556][  7]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.16-00.21.46:556][  7]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.16-00.21.46:556][  7]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.16-00.21.46:556][  7]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.16-00.21.46:556][  7]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.16-00.21.46:579][  7]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.16-00.21.47:660][124]LogSlate: Window 'mesh_Default_OcclusionRoughnessMetallic' being destroyed
+[2026.12.16-00.21.47:668][124]LogSlate: Window 'mesh_Default_OcclusionRoughnessMetallic' being destroyed
+[2026.12.16-00.21.51:100][474]LogContentBrowser: Deferred new asset file creation: NewMaterial
+[2026.12.16-00.21.51:111][474]LogContentBrowser: Creating deferred item: NewMaterial
+[2026.12.16-00.21.51:124][475]LogContentBrowser: Renaming the item being created (Deferred Item: NewMaterial).
+[2026.12.16-00.21.58:119][290]LogContentBrowser: Attempting asset rename: NewMaterial -> M_Table
+[2026.12.16-00.21.58:120][290]LogContentBrowser: End creating deferred item NewMaterial
+[2026.12.16-00.22.00:055][408]LogAssetEditorSubsystem: Opening Asset editor for Material /Game/LevelPrototyping/Textures/Table/M_Table.M_Table
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: ================================================
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Total job queries 1,383, among them cache hits 314 (22.70%), DDC hits 306 (22.13%), Duplicates 102 (7.38%)
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Tracking 421 distinct input hashes that result in 259 distinct outputs (61.52%)
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: RAM used: 3.56 MiB of 819.20 MiB budget. Usage: 0.43%
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Shaders Compiled: 892
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Jobs assigned 892, completed 892 (100%)
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Average time worker was idle: 14.80 s
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Time job spent in pending queue: average 0.06 s, longest 0.26 s
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Job execution time: average 0.33 s, max 1.25 s
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Job life time (pending + execution): average 0.39 s, max 1.48
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Shader code size: total 7.12 MiB, numShaders 892, average 8.174 KiB, min 3.527 KiB, max 26.398 KiB
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 87.74 s
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Jobs were issued in 892 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Average processing rate: 10.17 jobs/sec
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Total thread time: 199.339 s
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Total thread preprocess time: 26.568 s
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Percentage time preprocessing: 13.33%
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Effective parallelization: 2.27 (times faster than compiling all shaders on one thread). Compare with number of workers: 10 - 0.227190
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    4 times, average 0.61 sec, max 0.66 sec, min 0.54 sec)
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled   10 times, average 0.56 sec, max 0.77 sec, min 0.44 sec)
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    4 times, average 0.55 sec, max 0.62 sec, min 0.48 sec)
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled    8 times, average 0.51 sec, max 0.64 sec, min 0.39 sec)
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled  129 times, average 0.49 sec, max 0.88 sec, min 0.36 sec)
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 31.74% of total time (compiled  129 times, average 0.49 sec, max 0.88 sec, min 0.36 sec)
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 23.80% of total time (compiled  254 times, average 0.19 sec, max 0.39 sec, min 0.12 sec)
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 17.28% of total time (compiled  232 times, average 0.15 sec, max 0.22 sec, min 0.11 sec)
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display:                                                 FLumenCardPS - 10.82% of total time (compiled  126 times, average 0.17 sec, max 0.62 sec, min 0.10 sec)
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display:                                                 FLumenCardVS - 9.03% of total time (compiled  123 times, average 0.15 sec, max 0.22 sec, min 0.11 sec)
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: === Material stats ===
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Materials Translated:    650
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Material Total Translate Time: 1.12 s
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Material Translation Only: 0.14 s (13%)
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: Material Cache Hits: 9 (1%)
+[2026.12.16-00.22.05:669][801]LogShaderCompilers: Display: ================================================
+[2026.12.16-00.22.23:779][257]LogMaterialEditor: Saving and Compiling material M_Table
+[2026.12.16-00.22.23:880][257]LogUObjectHash: Compacting FUObjectHashTables data took   0.49ms
+[2026.12.16-00.22.24:382][257]LogUObjectHash: Compacting FUObjectHashTables data took   0.93ms
+[2026.12.16-00.22.24:393][257]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-00.22.24:461][257]LogFileHelpers: Saving Package: /Game/LevelPrototyping/Textures/Table/M_Table
+[2026.12.16-00.22.24:461][257]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/LevelPrototyping/Textures/Table/M_Table] ([1] browsable assets)...
+[2026.12.16-00.22.24:523][257]OBJ SavePackage:     Rendered thumbnail for [Material /Game/LevelPrototyping/Textures/Table/M_Table.M_Table]
+[2026.12.16-00.22.24:523][257]OBJ SavePackage: Finished generating thumbnails for package [/Game/LevelPrototyping/Textures/Table/M_Table]
+[2026.12.16-00.22.24:530][257]LogSavePackage: Moving output files for package: /Game/LevelPrototyping/Textures/Table/M_Table
+[2026.12.16-00.22.24:530][257]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/M_Table29E9D8A64EF2E713B9BC33A717858F0B.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/Table/M_Table.uasset'
+[2026.12.16-00.22.24:537][257]LogFileHelpers: InternalPromptForCheckoutAndSave took 144.706 ms (total: 3.53 sec)
+[2026.12.16-00.22.24:606][257]LogContentValidation: Enabled validators:
+[2026.12.16-00.22.24:606][257]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-00.22.24:606][257]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.16-00.22.24:606][257]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-00.22.24:606][257]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-00.22.24:606][257]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-00.22.24:606][257]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-00.22.24:606][257]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-00.22.24:606][257]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.16-00.22.24:606][257]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.16-00.22.24:606][257]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.16-00.22.24:606][257]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.16-00.22.24:607][257]AssetCheck: /Game/LevelPrototyping/Textures/Table/M_Table Validating asset
+[2026.12.16-00.22.24:607][257]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.16-00.22.24:607][257]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.16-00.22.24:607][257]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.16-00.22.24:607][257]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.16-00.22.24:607][257]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.16-00.22.24:607][257]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.16-00.22.24:607][257]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.16-00.22.24:607][257]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.16-00.22.24:607][257]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.16-00.22.24:607][257]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.16-00.22.24:637][257]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.16-00.22.26:592][418]LogSlate: Window 'M_Table' being destroyed
+[2026.12.16-00.22.26:599][418]LogSlate: Window 'M_Table' being destroyed
+[2026.12.16-00.22.26:629][418]LogWorld: UWorld::CleanupWorld for World_16, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-00.22.26:630][418]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.22.26:671][418]LogUObjectHash: Compacting FUObjectHashTables data took   0.54ms
