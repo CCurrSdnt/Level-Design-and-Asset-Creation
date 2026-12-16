@@ -3351,3 +3351,60 @@ FPackageName: Skipped package /Game/LevelPrototyping/Textures/mesh_Default_Occlu
 [2026.12.16-00.17.32:472][966]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
 [2026.12.16-00.17.32:472][966]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
 [2026.12.16-00.17.32:505][966]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.16-00.17.48:932][144]LogSlate: Window 'M_Barrel' being destroyed
+[2026.12.16-00.17.48:938][144]LogSlate: Window 'M_Barrel' being destroyed
+[2026.12.16-00.17.48:952][144]LogWorld: UWorld::CleanupWorld for World_11, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-00.17.48:952][144]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-00.17.48:986][144]LogUObjectHash: Compacting FUObjectHashTables data took   0.54ms
+[2026.12.16-00.18.21:249][353]LogStreaming: Display: FlushAsyncLoading(549): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.16-00.18.21:254][353]LogInterchangeEngine: [Pending] Importing
+[2026.12.16-00.18.21:254][353]LogInterchangeEngine: Display: Interchange start importing source [D:/Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/LevelPrototyping/Textures/CopperPot/mesh_Default_BaseColor.png]
+[2026.12.16-00.18.21:913][355]LogStreaming: Display: FlushAsyncLoading(550): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.16-00.18.22:222][357]LogInterchangeEngine: Display: Interchange import completed [D:/Uni/Level-Design-...g/Textures/CopperPot/mesh_Default_BaseColor.png]
+[2026.12.16-00.18.22:305][357]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.12.16-00.18.22:310][357]LogInterchangeEngine: Display: Import Done in 1.05984 seconds.
+[2026.12.16-00.18.22:310][357]LogInterchangeEngine: [Pending] Importing - Operation Completed.
+[2026.12.16-00.18.22:310][357]LogInterchangeEngine: [Success] Import Done
+[2026.12.16-00.18.31:852][209]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.16-00.18.31:916][209]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/J1/2VID8WSDKMX3Z38955KZHT
+[2026.12.16-00.18.31:933][209]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/J1/2VID8WSDKMX3Z38955KZHT
+[2026.12.16-00.18.31:934][209]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/2VID8WSDKMX3Z38955KZHT661F51F84D321BBEB77BA1A2C17C4E4C.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/J1/2VID8WSDKMX3Z38955KZHT.uasset'
+[2026.12.16-00.18.31:949][209]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/GZ/TTBKQTM7H2HDLWB3T16ZLY
+[2026.12.16-00.18.31:954][209]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/GZ/TTBKQTM7H2HDLWB3T16ZLY
+[2026.12.16-00.18.31:954][209]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/TTBKQTM7H2HDLWB3T16ZLY4FE35F114586BB5A733BF996FC84B738.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/GZ/TTBKQTM7H2HDLWB3T16ZLY.uasset'
+[2026.12.16-00.18.31:969][209]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/N3/FQV2FW1I8D4Z06TF38UTCR
+[2026.12.16-00.18.31:976][209]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/N3/FQV2FW1I8D4Z06TF38UTCR
+[2026.12.16-00.18.31:976][209]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/FQV2FW1I8D4Z06TF38UTCRA28C34FC4FE98C9304C9DDA19FDB080D.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/N3/FQV2FW1I8D4Z06TF38UTCR.uasset'
+[2026.12.16-00.18.31:977][209]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/FM/CYSM4XZABQNAVS182WQZSS
+[2026.12.16-00.18.31:982][209]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/FM/CYSM4XZABQNAVS182WQZSS
+[2026.12.16-00.18.31:982][209]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/CYSM4XZABQNAVS182WQZSS750A9281409F0D7F986A97B5E8245B47.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/FM/CYSM4XZABQNAVS182WQZSS.uasset'
+[2026.12.16-00.18.31:983][209]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/HH/BIAWP2Z8HW32809JWMRLU3
+[2026.12.16-00.18.31:988][209]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/HH/BIAWP2Z8HW32809JWMRLU3
+[2026.12.16-00.18.31:988][209]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/BIAWP2Z8HW32809JWMRLU367BFC0C8445755FD35CAF287FC1D41AC.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/HH/BIAWP2Z8HW32809JWMRLU3.uasset'
+[2026.12.16-00.18.31:989][209]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/M0/5X6SO647OGU9Q1QBRR3B4M
+[2026.12.16-00.18.31:994][209]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/M0/5X6SO647OGU9Q1QBRR3B4M
+[2026.12.16-00.18.31:994][209]LogSavePackage: Moving '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Saved/5X6SO647OGU9Q1QBRR3B4MCB041CE143800DE524DFA3973A9227E5.tmp' to '../../../../../Uni/Level-Design-and-Asset-Creation/Level-Design-and-Asset-Creation/CastlePrototype/Prototype/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/M0/5X6SO647OGU9Q1QBRR3B4M.uasset'
+[2026.12.16-00.18.32:006][209]LogFileHelpers: InternalPromptForCheckoutAndSave took 154.630 ms (total: 2.52 sec)
+[2026.12.16-00.18.32:085][209]LogContentValidation: Enabled validators:
+[2026.12.16-00.18.32:085][209]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.16-00.18.32:085][209]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.16-00.18.32:085][209]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.16-00.18.32:085][209]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.16-00.18.32:085][209]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.16-00.18.32:085][209]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.16-00.18.32:085][209]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.16-00.18.32:085][209]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.16-00.18.32:086][209]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.16-00.18.32:099][209]LogContentValidation: Display: Starting to validate 1 assets (6 associated objects such as actors)
+[2026.12.16-00.18.32:099][209]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.16-00.18.32:124][209]AssetCheck: /Game/FirstPerson/Lvl_FirstPerson Validating asset
+[2026.12.16-00.18.32:125][209]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.16-00.18.32:125][209]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.16-00.18.32:125][209]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.16-00.18.32:125][209]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.16-00.18.32:125][209]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.16-00.18.32:125][209]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.16-00.18.32:125][209]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.16-00.18.32:125][209]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.16-00.18.32:125][209]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.16-00.18.32:125][209]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
